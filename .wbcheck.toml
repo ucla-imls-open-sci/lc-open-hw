@@ -1,0 +1,4 @@
+# wbcheck's contraction heuristic (WB404) is advisory, not a Carpentries rule.
+# Ignored for these two episodes after review (2026-12-18).
+[ignore]
+ids = ["5f70b38879b1", "f1d806397962"]
