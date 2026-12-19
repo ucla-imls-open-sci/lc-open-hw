@@ -257,7 +257,7 @@ AudioMoth, from [Open Acoustic Devices](https://www.openacousticdevices.info/), 
 
 ## Challenge 2: Read a project's front door
 
-Open the Scientific Instruments section of the community-maintained [Awesome Open Hardware list](https://github.com/delftopenhardware/awesome-open-hardware) and choose one project that is not one of the three in the tabs above (not Open Ephys, AudioMoth, or OpenFlexure). Spend about 10 minutes on its website or repository. Find out:
+Choose one project from the Scientific Instruments section of the community-maintained [Awesome Open Hardware list](https://github.com/delftopenhardware/awesome-open-hardware). If you are unsure where to start, try [mesoSPIM](https://mesospim.org/), [OpenBCI](https://openbci.com/), or [Safecast](https://safecast.org/). You can also choose another project from the Scientific Instruments section, except Open Ephys, AudioMoth, or OpenFlexure. Spend about 10 minutes on its website or repository. Find out:
 
 1. Where are the design files, or what does the site say about them?
 2. Which license does the site name, if any?
@@ -265,7 +265,9 @@ Open the Scientific Instruments section of the community-maintained [Awesome Ope
 4. Where could a researcher ask for help?
 5. Can someone buy it ready made, or only build it?
 
-Then answer: could a researcher in a lab with no engineer use this project? What was the hardest question to answer, and where did you look?
+You do not need to find every answer. Record anything you could not establish from the pages you visited.
+
+Based on what you found, what could a researcher in a lab with no engineer do: buy and operate it, build it, or maintain it? What support would they need? Point to evidence on the site. What was hardest to establish, and where did you look?
 
 ::::::::::::::::::::::::::::::: solution 
 
@@ -281,7 +283,8 @@ Points to draw out:
 
 - A project can sell finished units and still be open. Selling hardware does not make a design closed.
 - The license is often the hardest item to find. If you cannot find it in two clicks, that is a finding to report, not a failure of your search.
-- A good answer names the question that was hardest and says where the learner looked.
+- A good answer separates the three options (buy and operate, build, maintain) and points to evidence on the site for each. "I could not establish this" is an acceptable answer when it is recorded.
+- A good answer also names the question that was hardest and says where the learner looked.
 - The list is a set of leads. It does not say which projects are well documented or openly licensed, which is why you check each one.
 
 :::::::::::::::::::::::::::
