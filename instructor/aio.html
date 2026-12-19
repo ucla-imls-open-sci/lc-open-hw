@@ -581,8 +581,13 @@ overlap in the idea that anyone can study, modify, make and share.</div>
 </figure><p>What they share is the idea that other people should be able to
 study, modify, make and share the work. They differ in what they cover
 (software or physical things), who they are written for, and how much
-they say about research. The diagram is a simplification, and real
-projects often sit between definitions.</p>
+they say about research. The Research Data Alliance’s <a href="https://www.rd-alliance.org/groups/fair-principles-research-hardware/outputs/research-hardware-definition/" class="external-link">Research
+Hardware Definition</a> (2024) adds a useful distinction: the physical
+object is one thing, and the package of digital assets around it (design
+files, software, documentation, branding) is another. When you ask
+whether something is open, ask which of these you are looking at. The
+diagram is a simplification, and real projects often sit between
+definitions.</p>
 <div id="grey-areas-does-it-count-as-open-hardware" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
@@ -992,7 +997,7 @@ would ask to better assess their choice.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ul>
 <li>Where do you plan to share the documentation? (A lab website, a
@@ -1050,7 +1055,7 @@ repository from the maker community</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <p>1 is D, 2 is A, 3 is C, 4 is B. The answers follow the descriptions
 above. Projects from different origins keep their documentation in
@@ -1176,7 +1181,7 @@ questions would you ask to identify if the project is usable?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
   <h4 class="accordion-header" id="headingSolution3"> Possible answers </h4>
 </button>
-<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
+<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
 <div class="accordion-body">
 <ul>
 <li>Is the documentation complete and clear?</li>
@@ -1620,13 +1625,16 @@ sharing. These repositories are the standard in software development,
 and will be easily accessible to some researchers but not to most of
 them. A good README file or website associated with the repository is
 needed for broad accessibility.</p>
-<p>Some platforms like <a href="http://Hackaday.io" class="external-link">Hackaday.io</a> or
+<p>Some platforms like <a href="https://hackaday.io/" class="external-link">Hackaday.io</a> or
 <a href="https://wikifactory.com/platform/" class="external-link">Wikifactory</a> offer
 dedicated hosting for hardware designs. These are often websites where
 makers and scientists can present their work and receive feedback from
-peers. Specific communities, like biohacking ones, run their own Wikis.
-These are more accessible than repositories, but if they don’t point to
-them they may lack essential information (such as version control).</p>
+peers. On Wikifactory, browsing public projects is free, but hosting a
+public project of your own is by application, so check the current terms
+before you recommend it to a researcher. Specific communities, like
+biohacking ones, run their own Wikis. These are more accessible than
+repositories, but if they don’t point to them they may lack essential
+information (such as version control).</p>
 <p>Academic journals are another route: publications such as <a href="https://www.hardware-x.com/" class="external-link">HardwareX</a> or the <a href="https://ojs.lib.uwo.ca/index.php/openhardware" class="external-link">Journal of Open
 Hardware</a> allow researchers to publish peer-reviewed articles that
 include design files and documentation. In recent years, traditional
@@ -1636,10 +1644,13 @@ microscopy in journals such as <a href="https://opg.optica.org/boe/" class="exte
 <p>In addition, some institutions maintain their own open access
 repositories, where staff and students can deposit hardware designs
 alongside datasets or publications. The <a href="https://www.ohwr.org/" class="external-link">Open Hardware Repository (OHR)</a> at CERN
-is an early example of a platform where engineers and scientists share
-designs for scientific instruments under open licenses, making it a
-valuable resource for librarians seeking high-quality, peer-tested
-hardware documentation.</p>
+began in 2009 as a place for electronics designers at physics facilities
+to collaborate. Today it is a browsable catalogue of designs for
+controls and data acquisition in physics, and it links to where each
+design is hosted. It is a useful place to search, but a catalogue record
+is only the first step: follow the link to find the project’s actual
+files and documentation, and check them as you would for any other
+design.</p>
 <div id="callout1" class="callout">
 <div class="callout-square">
 <i class="callout-icon" data-feather="bell"></i>
@@ -2053,7 +2064,9 @@ justice</td>
 <td align="center"><a href="https://opensciencehardware.org" class="external-link">Open
 Science Hardware Foundation (OSHF)</a></td>
 <td align="center">Stewardship of the GOSH movement, fiscal sponsorship,
-governance</td>
+governance, and a <a href="https://library.opensciencehardware.org/" class="external-link">library of OSH
+literature, reports and policy</a>
+</td>
 <td align="center">Institutions, funders, community builders</td>
 <td align="center">Website, contact form, governance updates</td>
 </tr>
@@ -2073,16 +2086,18 @@ groups</td>
 </tr>
 <tr>
 <td align="center"><a href="https://wikifactory.com" class="external-link">Wikifactory</a></td>
-<td align="center">Collaborative platform for hardware design</td>
+<td align="center">Platform for finding hardware designs; hosting a
+public project is by application</td>
 <td align="center">Makers, product developers</td>
-<td align="center">Platform, project hosting, discussions</td>
+<td align="center">Browse projects, apply to host, discussions</td>
 </tr>
 <tr>
 <td align="center"><a href="https://ohwr.org" class="external-link">CERN Open Hardware
 Repository (OHR)</a></td>
-<td align="center">Scientific hardware sharing and collaboration</td>
+<td align="center">Catalogue of open hardware designs for physics
+controls and data acquisition, linking to where they are hosted</td>
 <td align="center">Scientists, engineers</td>
-<td align="center">OHR, Git-based repositories</td>
+<td align="center">Browse the catalogue, follow links to projects</td>
 </tr>
 <tr>
 <td align="center">Local makerspaces / fab labs</td>
