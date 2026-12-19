@@ -109,7 +109,7 @@ In their 2021 Open Science recommendation, UNESCO defines open science hardware 
 
 ![The OSI, OSHWA and UNESCO definitions of open overlap in the idea that anyone can study, modify, make and share.](fig/open-definitions-venn.svg){alt='Venn diagram of three overlapping circles labelled OSI open source definition, OSHWA open source hardware definition and UNESCO open science hardware. The overlap in the centre reads: Anyone can study, modify, make and share.'}
 
-What they share is the idea that other people should be able to study, modify, make and share the work. They differ in what they cover (software or physical things), who they are written for, and how much they say about research. The diagram is a simplification, and real projects often sit between definitions.
+What they share is the idea that other people should be able to study, modify, make and share the work. They differ in what they cover (software or physical things), who they are written for, and how much they say about research. The Research Data Alliance's [Research Hardware Definition](https://www.rd-alliance.org/groups/fair-principles-research-hardware/outputs/research-hardware-definition/) (2024) adds a useful distinction: the physical object is one thing, and the package of digital assets around it (design files, software, documentation, branding) is another. When you ask whether something is open, ask which of these you are looking at. The diagram is a simplification, and real projects often sit between definitions.
 
 ::::::::::::::::: challenge
 
