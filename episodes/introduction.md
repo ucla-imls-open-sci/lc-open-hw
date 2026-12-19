@@ -243,13 +243,33 @@ OpenFlexure is a high-precision, 3D-printed microscope designed to be affordable
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Find open science hardware projects
+## Challenge 2: Read a project's front door
 
-Use a simple browser search and list the three most interesting open science hardware projects you can find online.
+Choose one of the three projects above (Open Ephys, AudioMoth, or OpenFlexure) and spend about 10 minutes on its website. Find out:
+
+1. Where are the design files, or what does the site say about them?
+2. Which license does the site name, if any?
+3. Is there a build or assembly guide?
+4. Where could a researcher ask for help?
+5. Can someone buy it ready made, or only build it?
+
+Then answer: could a researcher in a lab with no engineer use this project? What was the hardest question to answer, and where did you look?
 
 ::::::::::::::::::::::::::::::: solution 
 
-Many possible answers!
+## Sample findings
+
+Answers differ by project, and the websites change. This is what the home pages showed when we checked in December 2026:
+
+- **OpenFlexure** has step-by-step build instructions, a page of vendors and parts suppliers, and a community forum. The site describes a commercial-friendly open-source license. The license text itself belongs with the design files, so a careful reader goes there to confirm it.
+- **Open Ephys** has a store of ready-made tools, documentation, a mailing list, and a link to its GitHub projects. It also has a License page and a repair policy.
+- **AudioMoth** sells through official distributors and an online shop, and offers software, alternative firmware, datasheets, and a support forum. We did not find the hardware license on the home page, so a librarian would need to look further.
+
+Points to draw out:
+
+- A project can sell finished units and still be open. Selling hardware does not make a design closed.
+- The license is often the hardest item to find. If you cannot find it in two clicks, that is a finding to report, not a failure of your search.
+- A good answer names the question that was hardest and says where the learner looked.
 
 :::::::::::::::::::::::::::
 ::::::::::::::::::::::::::
