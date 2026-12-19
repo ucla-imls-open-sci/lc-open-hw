@@ -13,7 +13,7 @@ exercises: 10
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Describe how the diversity of open science hardware projects affects what documentation they need.
+- Explain why different open science hardware projects need different documentation.
 - Identify the main elements of an open science hardware project and use them to assess whether a design is reusable.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
