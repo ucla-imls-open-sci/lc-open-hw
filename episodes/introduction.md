@@ -22,7 +22,7 @@ exercises: 10
 
 ## Why a course for librarians?
 
-Many librarians already work with much of what makes open science hardware (OSH) useful: open data and open software, git forges (websites such as GitHub or GitLab that host shared code and design files) and repositories, licensing, citation, and the local research community. Three things make librarians well placed to support OSH:
+Many librarians already work with much of what makes open science hardware (OSH) useful: open data and open software, git forges (websites such as GitHub or GitLab that host shared code and design files) and repositories, licensing, citation, and the local research community. Librarians are well placed to support OSH:
 
 -   **Reach.** Each librarian supports many researchers, so one librarian who knows where to look and what to ask can help many projects.
 -   **Findability.** Librarians know metadata, discovery and how to evaluate sources, and hardware designs are hard to find.
@@ -87,7 +87,7 @@ Edit the list if your group differs. A mix of terms participants probably know (
 
 ## Background: complex challenges, open opportunities
 
-The challenges we are facing in the 21st century call for a more democratic, collaborative, all hands on deck approach to science and technology. But to participate in research, people need tools. Ideally, tools that would allow anyone to locally pursue the research questions they are seeking to answer.
+The challenges we are facing in the 21st century call for a more democratic, collaborative, all hands on deck approach to science and technology. To take part in research, people need tools, ideally ones that let anyone pursue their own research questions locally.
 
 During the last decade, following the ideas of [free and open source software](https://en.wikipedia.org/wiki/Free_and_open-source_software) and seizing the opportunities opened by the [maker movement](https://en.wikipedia.org/wiki/Maker_culture), more and more people started building their own tools for research. Taking the “open” in open science one step further, they release their creations or modifications under open licenses, sharing them through different internet platforms so anyone can build, study, modify, or commercialize them.
 
@@ -101,13 +101,13 @@ In their 2021 Open Science recommendation, UNESCO defines open science hardware 
 
 ## What counts as "open"?
 
-"Open" is used in several related ways, and they do not mean exactly the same thing. Three definitions come up most often in this course:
+"Open" is used in several related ways, and they do not mean exactly the same thing. These definitions come up most often in this course:
 
 -   The **Open Source Definition** of the Open Source Initiative (OSI), written for software.
 -   The **Open Source Hardware Definition** of the Open Source Hardware Association (OSHWA), written for physical designs.
 -   **Open science hardware**, as described in the UNESCO definition above, which adds the aim of making hardware for research available to as many people as possible.
 
-![Venn diagram of three overlapping circles: the OSI open source definition, the OSHWA open source hardware definition, and UNESCO open science hardware. The overlap in the centre reads "Anyone can study, modify, make and share".](fig/open-definitions-venn.svg)
+![The OSI, OSHWA and UNESCO definitions of open overlap in the idea that anyone can study, modify, make and share.](fig/open-definitions-venn.svg){alt='Venn diagram of three overlapping circles labelled OSI open source definition, OSHWA open source hardware definition and UNESCO open science hardware. The overlap in the centre reads: Anyone can study, modify, make and share.'}
 
 What they share is the idea that other people should be able to study, modify, make and share the work. They differ in what they cover (software or physical things), who they are written for, and how much they say about research. The Research Data Alliance's [Research Hardware Definition](https://www.rd-alliance.org/groups/fair-principles-research-hardware/outputs/research-hardware-definition/) (2024) adds a useful distinction: the physical object is one thing, and the package of digital assets around it (design files, software, documentation, branding) is another. When you ask whether something is open, ask which of these you are looking at. The diagram is a simplification, and real projects often sit between definitions.
 
@@ -140,11 +140,11 @@ There is not always one right answer. The point is to see which questions to ask
 
 Today, researchers in academia have a hard time making science hardware work for their own needs. Science tools can be considered what we call black boxes: we know what goes in and what we get back, but we have limited or no information on their internal workings or design. This is a significant problem for science in terms of reproducibility, but it also has other consequences.
 
-For scientists, black boxes are a problem because they make it difficult to source, maintain and adapt tools to different needs. Science often demands adapting experimental settings to new research questions; collaborative research with communities or citizen science projects often presents needs that were not originally conceived in the design of science hardware. The lack of access to blueprints combined with the niche, highly-specialized nature of science increases labs' dependence on centralized vendors; only some can afford the extra costs and delays.
+For scientists, black boxes are a problem because they make it difficult to source, maintain and adapt tools to different needs. Science often demands adapting experimental settings to new research questions; collaborative research with communities or citizen science projects often presents needs that were not originally conceived in the design of science hardware. The lack of access to blueprints combined with the niche, highly specialized nature of science increases labs' dependence on centralized vendors; only some can afford the extra costs and delays.
 
-Beyond customization, most of the tools used in research today are unevenly distributed. Science infrastructure is usually available to highly skilled experts, well-funded laboratories, and renowned institutions in countries with high investments in science and technology. For many scientists with limited budgets, access to the tools for research is hampered by prohibitive import taxes, lack of access to technical support, or inability to source spare parts. It becomes even more difficult for those communities aiming to participate in research in non-conventional settings, outside academia.
+Beyond customization, most of the tools used in research today are unevenly distributed. Science infrastructure is usually available to highly skilled experts, well-funded laboratories, and well-known institutions in countries with high investments in science and technology. For many scientists with limited budgets, access to the tools for research is hampered by prohibitive import taxes, lack of access to technical support, or inability to source spare parts. It becomes even more difficult for those communities aiming to participate in research in non-conventional settings, outside academia.
 
-![Domains of open science, including open hardware, from the 2021 UNESCO Open Science Recommendation](fig/unesco.png)
+![Domains of open science, including open hardware, from the 2021 UNESCO Open Science Recommendation](fig/unesco.png){alt='Puzzle-style diagram around a centre labelled Open Science, with four sections: open scientific knowledge, open science infrastructures, open engagement of societal actors, and open dialogue with other knowledge systems. Open scientific knowledge lists scientific publications, open research data, open educational resources, open source software and source code, and open hardware.'}
 
 ::: instructor
 
@@ -172,7 +172,7 @@ There are several benefits of OSH, including:
 
 7. **Sustainability:** OSH designs can be more sustainable than proprietary products because they can be repaired and modified, extending the lifespan of the product and reducing waste. And in the case of the supplier going out of business, users and/or third party companies can keep systems running. 
 
-8. **Education:** OSH designs can be a valuable educational tool, allowing students and researchers to learn from it, and fully understand how a certain tool is capable of capturing data on specific phenomena/events. This in turn opens up the opportunity for the design of better experiments and better control of data being output by equipment. 
+8. **Education:** OSH designs can be a useful educational tool, allowing students and researchers to learn from it, and fully understand how a certain tool is capable of capturing data on specific phenomena/events. This in turn opens up the opportunity for the design of better experiments and better control of data being output by equipment. 
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -206,15 +206,15 @@ Identify three ways in which open science hardware aligns with library values of
 - Supports community-driven knowledge: OSH is often built and improved by communities, similar to how libraries value sharing knowledge openly.
 
 **PRESERVATION**
-- It documents everything: OSH projects usually include manuals, design files, parts lists, etc. That makes them easy to reproduce and store—just like libraries archive useful information.
+- It documents everything: OSH projects usually include manuals, design files, parts lists, etc. That makes them easy to reproduce and store, just like libraries archive useful information.
 
 - It keeps knowledge from disappearing: If a company stops making a tool, you’re stuck. But if it’s open, the design still exists and can be reused or repaired later.
 
 - Formats and licenses make reuse easier :Like how libraries like open formats (PDF, CSV, etc.), OSH encourages using accessible formats and clear licenses, so designs can be preserved and reused easily.
 
-- People can adapt and remix the designs: like preserving not just the object, but the idea behind it—so others can build new things from the old.
+- People can adapt and remix the designs: this preserves the idea behind the object, so others can build new things from the old.
 
-- It’s sustainable: by enabling repairs and upgrades instead of throwing things away, OSH supports long-term use and reduces waste—something libraries increasingly care about.
+- It’s sustainable: by enabling repairs and upgrades instead of throwing things away, OSH supports long-term use and reduces waste, which libraries increasingly care about.
 
 :::::::::::::::::::::::::::::::::
 :::::::::::::
@@ -223,15 +223,15 @@ Identify three ways in which open science hardware aligns with library values of
 
 ## Neuroscience: [Open Ephys](https://open-ephys.org/)
 
-Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort and fosters innovation across the global neuroscience community.
+Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort across the global neuroscience community.
 
-![Open Ephys piece of equipment](fig/oe.jpg)
+![Open Ephys piece of equipment](fig/oe.jpg){alt='Open Ephys equipment laid out on a white background: a data acquisition board in a clear case with cables attached, several small circuit boards, a servo motor, two LEDs and a black 3D-printed part.'}
 
 ## Conservation ecology: AudioMoth - [Open Acoustic Devices](https://www.openacousticdevices.info/)
 
 AudioMoth is a low-cost, open-source audio recorder designed for environmental and biodiversity research, capable of capturing both audible and ultrasonic sounds. Originally funded by UK research councils, it has been widely used to monitor wildlife and detect illegal activities impacting ecosystems, such as tracking jaguar and puma populations. Its affordability and open design have led to broader applications, including studies on human health and noise pollution. Now developed and distributed by Open Acoustic Devices, AudioMoth can be bought pre-assembled or built using freely available design files.
 
-![An AudioMoth in the wild](fig/audiomoth.png)
+![An AudioMoth in the wild](fig/audiomoth.png){alt='A green AudioMoth circuit board sealed in a clear plastic bag and fastened to a tree branch, with leaves in the background.'}
 
 ## Microscopy: [OpenFlexure](https://openflexure.org)
 
@@ -255,9 +255,9 @@ Many possible answers!
 
 ::::::::::::::::::::::: keypoints 
 
-- Open science hardware (OSH) makes scientific tools freely available to study, build, and adapt—supporting transparency and innovation.
+- Open science hardware (OSH) makes scientific tools freely available to study, build, and adapt, which supports transparency and innovation.
 - OSH addresses the limitations of proprietary “black box” tools by promoting reproducibility, accessibility, and customization.
-- It empowers researchers worldwide, especially those with limited resources, to participate in and contribute to science.
+- It lets researchers worldwide, especially those with limited resources, take part in and contribute to science.
 - Examples of open science hardware can be found in most academic fields, with salient examples in neuroscience, environmental monitoring and microscopy 
 - Recognizing an example is only the first step. The next lesson looks at what a project has to share before another person can reuse it.
 

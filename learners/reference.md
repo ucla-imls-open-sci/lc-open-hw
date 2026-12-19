@@ -84,7 +84,7 @@ FAIR Principles – A framework for data and knowledge sharing: Findable, Access
 
 Firmware – Low-level software embedded in hardware devices that controls their functions. Often included in OSH projects.
 
-FOSS (Free and Open Source Software) – A foundational movement advocating for the free use, modification, and sharing of software—its values inform open hardware licensing.
+FOSS (Free and Open Source Software) – A foundational movement advocating for the free use, modification, and sharing of software. Its values inform open hardware licensing.
 
 GitHub/GitLab – Online platforms for sharing code and hardware files, with version control and collaboration features. Commonly used in open science hardware projects.
 
