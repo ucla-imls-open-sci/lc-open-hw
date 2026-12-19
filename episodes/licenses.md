@@ -42,7 +42,7 @@ Licenses for OSH fall into two broad categories:
 
 The CERN Open Hardware Licence (OHL) is currently one of the most widely recommended licenses in OSH. It has three variants: strongly reciprocal (CERN-OHL-S), weakly reciprocal (CERN-OHL-W), and permissive (CERN-OHL-P). They allow researchers to choose the level of openness and control they’re comfortable with.
 
-![A table from The Turing Way comparing what four kinds of software license allow: strong copyleft, weak copyleft, permissive and proprietary. Use for anything and private changes are allowed under all the open types. Distributing the original, a modified version or a combined work requires the same license with source under strong copyleft, the same license with source (for combined works, any license with binary additions) under weak copyleft, and may be done under any license and binary-only under a permissive license. Proprietary licenses rarely allow any of these.](fig/lic.png)
+![Permission overview for software licences, from The Turing Way](fig/lic.png){alt='A table from The Turing Way comparing what four kinds of software license allow: strong copyleft, weak copyleft, permissive and proprietary. Use for anything and private changes are allowed under all the open types. Distributing the original, a modified version or a combined work requires the same license with source under strong copyleft, the same license with source (for combined works, any license with binary additions) under weak copyleft, and may be done under any license and binary-only under a permissive license. Proprietary licenses rarely allow any of these.'}
 
 The table describes software licenses. Use it as an analogy for hardware licenses, not as a statement of what a hardware license allows.
 

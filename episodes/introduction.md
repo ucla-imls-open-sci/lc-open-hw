@@ -107,7 +107,7 @@ In their 2021 Open Science recommendation, UNESCO defines open science hardware 
 -   The **Open Source Hardware Definition** of the Open Source Hardware Association (OSHWA), written for physical designs.
 -   **Open science hardware**, as described in the UNESCO definition above, which adds the aim of making hardware for research available to as many people as possible.
 
-![Venn diagram of three overlapping circles: the OSI open source definition, the OSHWA open source hardware definition, and UNESCO open science hardware. The overlap in the centre reads "Anyone can study, modify, make and share".](fig/open-definitions-venn.svg)
+![The OSI, OSHWA and UNESCO definitions of open overlap in the idea that anyone can study, modify, make and share.](fig/open-definitions-venn.svg){alt='Venn diagram of three overlapping circles labelled OSI open source definition, OSHWA open source hardware definition and UNESCO open science hardware. The overlap in the centre reads: Anyone can study, modify, make and share.'}
 
 What they share is the idea that other people should be able to study, modify, make and share the work. They differ in what they cover (software or physical things), who they are written for, and how much they say about research. The diagram is a simplification, and real projects often sit between definitions.
 
@@ -144,7 +144,7 @@ For scientists, black boxes are a problem because they make it difficult to sour
 
 Beyond customization, most of the tools used in research today are unevenly distributed. Science infrastructure is usually available to highly skilled experts, well-funded laboratories, and well-known institutions in countries with high investments in science and technology. For many scientists with limited budgets, access to the tools for research is hampered by prohibitive import taxes, lack of access to technical support, or inability to source spare parts. It becomes even more difficult for those communities aiming to participate in research in non-conventional settings, outside academia.
 
-![Domains of open science, including open hardware, from the 2021 UNESCO Open Science Recommendation](fig/unesco.png)
+![Domains of open science, including open hardware, from the 2021 UNESCO Open Science Recommendation](fig/unesco.png){alt='Puzzle-style diagram around a centre labelled Open Science, with four sections: open scientific knowledge, open science infrastructures, open engagement of societal actors, and open dialogue with other knowledge systems. Open scientific knowledge lists scientific publications, open research data, open educational resources, open source software and source code, and open hardware.'}
 
 ::: instructor
 
@@ -225,13 +225,13 @@ Identify three ways in which open science hardware aligns with library values of
 
 Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort across the global neuroscience community.
 
-![Open Ephys piece of equipment](fig/oe.jpg)
+![Open Ephys piece of equipment](fig/oe.jpg){alt='Open Ephys equipment laid out on a white background: a data acquisition board in a clear case with cables attached, several small circuit boards, a servo motor, two LEDs and a black 3D-printed part.'}
 
 ## Conservation ecology: AudioMoth - [Open Acoustic Devices](https://www.openacousticdevices.info/)
 
 AudioMoth is a low-cost, open-source audio recorder designed for environmental and biodiversity research, capable of capturing both audible and ultrasonic sounds. Originally funded by UK research councils, it has been widely used to monitor wildlife and detect illegal activities impacting ecosystems, such as tracking jaguar and puma populations. Its affordability and open design have led to broader applications, including studies on human health and noise pollution. Now developed and distributed by Open Acoustic Devices, AudioMoth can be bought pre-assembled or built using freely available design files.
 
-![An AudioMoth in the wild](fig/audiomoth.png)
+![An AudioMoth in the wild](fig/audiomoth.png){alt='A green AudioMoth circuit board sealed in a clear plastic bag and fastened to a tree branch, with leaves in the background.'}
 
 ## Microscopy: [OpenFlexure](https://openflexure.org)
 
