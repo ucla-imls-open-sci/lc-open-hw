@@ -12,6 +12,7 @@ Links mentioned in the lesson and during workshops, grouped by episode.
 ### Introduction: What is open science hardware?
 
 - [UNESCO Recommendation on Open Science](https://www.unesco.org/en/open-science/about)
+- [RDA Research Hardware Definition](https://www.rd-alliance.org/groups/fair-principles-research-hardware/outputs/research-hardware-definition/) (2024)
 
 ### Lesson 2: How does open science hardware work?
 
@@ -21,6 +22,7 @@ Links mentioned in the lesson and during workshops, grouped by episode.
 - [SmogOff / Then Try This](https://thentrythis.org/projects/smogoff/)
 - [HardwareX journal](https://www.hardware-x.com)
 - [Wikifactory](https://wikifactory.com)
+- [Hardware documentation Guide](https://open-make.github.io/Hardware-template-guide/) (Julien Colomb, 2025), a guide to documentation across the life of a hardware project
 
 ### Lesson 3: Licenses and open science hardware
 
@@ -50,6 +52,7 @@ Links mentioned in the lesson and during workshops, grouped by episode.
 - [AfricaOSH](https://www.facebook.com/AfricaOSH)
 - [reGOSH (Latin America)](https://regosh.libres.cc/)
 - [Open Science Hardware Foundation](https://opensciencehardware.org)
+- [OSHF Library](https://library.opensciencehardware.org/) (launched 2026-10-05): literature, reports, policy and community resources about open science hardware. It is an evidence library, not a directory of buildable devices.
 
 ### Shared by participants
 
@@ -81,7 +84,7 @@ FAIR Principles – A framework for data and knowledge sharing: Findable, Access
 
 Firmware – Low-level software embedded in hardware devices that controls their functions. Often included in OSH projects.
 
-FOSS (Free and Open Source Software) – A foundational movement advocating for the free use, modification, and sharing of software—its values inform open hardware licensing.
+FOSS (Free and Open Source Software) – A foundational movement advocating for the free use, modification, and sharing of software. Its values inform open hardware licensing.
 
 GitHub/GitLab – Online platforms for sharing code and hardware files, with version control and collaboration features. Commonly used in open science hardware projects.
 
