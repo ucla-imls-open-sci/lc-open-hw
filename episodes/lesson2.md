@@ -13,7 +13,7 @@ exercises: 10
 
 ::::::::::::::::::::::::::::::::::::: objectives
 
-- Describe how the diversity of open science hardware projects affects what documentation they need.
+- Explain why different open science hardware projects need different documentation.
 - Identify the main elements of an open science hardware project and use them to assess whether a design is reusable.
 
 ::::::::::::::::::::::::::::::::::::::::::::::::
@@ -38,17 +38,41 @@ Imagine a researcher at your institution has developed a custom sensor and wants
 
 
 ## Some possible answers
-- Where do you plan to share the documentation?
-- Who is the intended audience or user community for your sensor?
-- What kind of documentation have you prepared?
-- Are you collaborating with any community or platform that supports open science hardware?
-- Have you chosen a license that allows others to freely reuse and adapt your design?
-- Are you considering publishing your work in a formal or informal venue?
-- Are you aiming to make the sensor easy to reproduce using accessible tools?
-- Would users need specialized equipment or knowledge to build or use the sensor?
+- Where do you plan to share the documentation? (A lab website, a repository, a wiki, and a journal article each reach different users, so the venue shapes how complete the documentation must be.)
+- Who is the intended audience or user community for your sensor? (The audience decides how much background the instructions must assume.)
+- What kind of documentation have you prepared? (This shows the gap between what exists and what someone needs to rebuild the sensor.)
+- Are you collaborating with any community or platform that supports open science hardware? (Communities often have their own documentation norms and can help close gaps.)
+- Have you chosen a license that allows others to freely reuse and adapt your design? (Without an open license, others cannot legally reuse the design, however complete it is.)
+- Are you considering publishing your work in a formal or informal venue? (Formal venues expect a written account. Informal ones may only hold files, so the documentation must stand on its own.)
+- Are you aiming to make the sensor easy to reproduce using accessible tools? (This decides whether the bill of materials and assembly steps must avoid specialized equipment.)
+- Would users need specialized equipment or knowledge to build or use the sensor? (If so, the documentation needs to say what is required and where to get it.)
 
 ::::::
 :::::: 
+
+:::::: challenge
+
+## Check your understanding: Who documents what?
+
+Match each project origin to the place where you would most likely find its documentation.
+
+1. A design from a maker community that uses 3D printers
+2. A design from an academic lab
+3. A tool built at a hackathon or a GOSH gathering
+4. A design released by a company under an open license
+
+A. A publication or an institutional repository
+B. The company's website
+C. A community forum, repository, or wiki
+D. A project page or repository from the maker community
+
+::::: solution
+
+1 is D, 2 is A, 3 is C, 4 is B. The answers follow the descriptions above. Projects from different origins keep their documentation in different places, which is why a librarian has to ask where a project came from before looking for its files.
+
+:::::
+
+::::::
 
 ## From idea to prototypes and more
 
