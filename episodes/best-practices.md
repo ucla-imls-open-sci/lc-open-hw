@@ -111,6 +111,22 @@ Even early-stage documentation can help others avoid duplication, learn from fai
 
 :::
 
+## Documentation also builds community
+
+Documentation explains how to build something. It also tells other people who a project is for, how to take part, and what recognition contributors can expect. The community-building chapter of Julien Colomb's [Hardware documentation Guide](https://open-make.github.io/Hardware-template-guide/) suggests thinking early about everyone who may touch the hardware: users, contributors, manufacturers, and the people who will eventually maintain, repair, and recycle it. The guide also notes that most open hardware communities are local, and that a project may not need a community to succeed.
+
+What helps a community can be small or large. It can be a note on work culture in the README, or a code of conduct, contribution guidelines, and a statement of how decisions are made. Replication tutorials, workshops, and training materials matter more for hardware than for software, especially when people will build the device themselves or use it for teaching. The Turing Way chapter on [open source hardware](https://book.the-turing-way.org/reproducible-research/open/open-hardware) adds a practical reason to document well: other people can replicate a design exactly or adapt it, and the author's future self counts as one of those collaborators.
+
+A question librarians can ask a researcher: who else could take part in this project, and what would you want them to do?
+
+## Depositing and citing open hardware
+
+A project on a git forge can change or disappear. Librarians already know how to help researchers keep a stable copy. Zenodo and institutional repositories can hold a snapshot of the hardware documentation and issue a persistent identifier such as a DOI. Zenodo can also archive a release from a GitHub project and give that version its own DOI, according to the Turing Way. A snapshot with a DOI gives other people something to cite.
+
+Repository metadata does not fit hardware well yet. [DataCite](https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/resourceTypeGeneral/) is a metadata schema used for research-output DOIs, and it has no resource type for a hardware design. Its `Instrument` type is meant for the individual physical device, and its documentation says a digital description or design of an instrument is not an instrument. A researcher who deposits a design has to choose the closest available type and say in the description what the files are. The Turing Way notes that there is no recommendation for citing hardware yet, and suggests treating it like other research outputs.
+
+For researchers who worry that sharing early means being scooped, a citable deposit is a way to show who did the work. Sharing also lets others build on a design in ways its author did not expect. The RDA [FAIR Principles for Research Hardware group](https://www.rd-alliance.org/groups/fair-principles-research-hardware/) works on how FAIR applies to hardware.
+
 ::: challenge 
 
 ## Challenge 2: Guiding compass
@@ -140,6 +156,8 @@ Based on the “Questions to ask before sharing” section, create a short guide
 - A well-documented OSH project should include at least: A README file,  design files in open formats, bill of materials (BOM), assembly/testing instructions, open licensing
 - Visible community engagement (e.g. GitHub issues, forum interactions, feedback) can be one clue that a project is maintained. It does not show that a design is usable, so check the documentation and license as well.
 - Even early-stage sharing of ideas, trade-offs, and decisions can support transparency, collaboration, and reuse.
+- Documentation can also build a community: it says who the project is for, how to take part, and what recognition contributors get.
+- A snapshot of the documentation in Zenodo or an institutional repository gives a design a DOI that people can cite. DataCite has no resource type for a hardware design yet, so the description has to say what the files are.
 - When a search or an assessment leaves questions, the project community is often the best place to ask. The next lesson covers which communities to point researchers toward.
 
 :::

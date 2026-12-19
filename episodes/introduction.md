@@ -184,6 +184,8 @@ People in the community are working towards alignment with FAIR, to make OSH:
 - Interoperable: Uses standard, widely accepted formats like STL (a common file format for 3D printing) or CSV (a plain-text table), and modular designs that work well with other systems.
 - Reusable: Complete documentation and clear licensing make it easy for others to build, adapt, and improve on the work.
 
+The best-practices episode covers how to deposit and cite a design, and where hardware does not yet fit repository metadata.
+
 ::::::::
 
 :::::::::::::::: challenge 
