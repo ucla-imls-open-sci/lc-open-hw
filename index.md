@@ -13,7 +13,7 @@ In five modules, participants explore what OSH is, how it is created and shared,
 
 # Learning Objectives
 
-Librarians will learn to critically assess project openness, navigate platforms, understand licensing strategies, and build confidence in referring researchers to peer communities. With practical examples, checklists, and challenges throughout, librarians will become informed guides and collaborators in the growing OSH ecosystem.
+Librarians will learn to critically assess project openness, navigate platforms, understand licensing strategies, and build confidence in referring researchers to peer communities. With practical examples, checklists, and challenges throughout, librarians will be informed guides and collaborators for researchers working with OSH.
 After taking this lesson, librarians will be able to: 
 
 - Explain what is open science hardware and which are its benefits in academia, providing concrete examples;

@@ -22,7 +22,7 @@ exercises: 10
 
 ## Why a course for librarians?
 
-Many librarians already work with much of what makes open science hardware (OSH) useful: open data and open software, git forges (websites such as GitHub or GitLab that host shared code and design files) and repositories, licensing, citation, and the local research community. Three things make librarians well placed to support OSH:
+Many librarians already work with much of what makes open science hardware (OSH) useful: open data and open software, git forges (websites such as GitHub or GitLab that host shared code and design files) and repositories, licensing, citation, and the local research community. Librarians are well placed to support OSH:
 
 -   **Reach.** Each librarian supports many researchers, so one librarian who knows where to look and what to ask can help many projects.
 -   **Findability.** Librarians know metadata, discovery and how to evaluate sources, and hardware designs are hard to find.
@@ -101,7 +101,7 @@ In their 2021 Open Science recommendation, UNESCO defines open science hardware 
 
 ## What counts as "open"?
 
-"Open" is used in several related ways, and they do not mean exactly the same thing. Three definitions come up most often in this course:
+"Open" is used in several related ways, and they do not mean exactly the same thing. These definitions come up most often in this course:
 
 -   The **Open Source Definition** of the Open Source Initiative (OSI), written for software.
 -   The **Open Source Hardware Definition** of the Open Source Hardware Association (OSHWA), written for physical designs.

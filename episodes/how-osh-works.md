@@ -103,7 +103,7 @@ Depending on the nature of the hardware, the design files can include circuit di
 
 Open hardware should include a detailed bill of materials (BOM), outlining every component needed, along with technical specifications and sources. Assembly instructions, often with visual aids or videos, guide users through construction and setup. Well-documented projects often include information on testing and calibration, helping users assess the tool’s performance. 
 
-All these elements should be accompanied by clear and open licensing, ensuring that others can legally reuse, adapt, and redistribute the work. 
+All these elements should be accompanied by clear and open licensing, so that others can legally reuse, adapt, and redistribute the work. 
 
 :::: callout
 

@@ -22,7 +22,7 @@ exercises: 10
 ## Researchers’ roles in OSH: users, developers and in-between
 
 As we’ve seen in previous lessons, researchers engage with open science hardware (OSH) in different ways: sometimes as developers creating new tools, and sometimes as users looking for ready-to-use solutions. 
-Understanding this distinction helps librarians tailor their support, whether that means guiding a researcher through licensing and documentation or helping them assess whether an existing tool meets their needs. Two examples will help clarify these situations.
+Understanding this distinction helps librarians tailor their support, whether that means guiding a researcher through licensing and documentation or helping them assess whether an existing tool meets their needs. Two examples show the difference.
 
 *Dr. Liu: Open science hardware as a research prototype*
 
