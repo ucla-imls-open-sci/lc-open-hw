@@ -93,6 +93,14 @@ While most OSH documentation begins once the design reaches the demonstrator sta
 
 Documenting decisions, trade-offs, and failed experiments can benefit others in the community and support a culture of transparency and learning. Librarians can help by encouraging researchers to share early and by helping them organize and preserve that documentation, which makes hardware development more collaborative, discoverable, and reproducible.
 
+## After the first prototype: life cycle, quality, and safety
+
+The path from prototype to product does not end the work. Someone has to maintain the hardware, repair it, and eventually dispose of it. Open designs can make this easier. The Turing Way chapter on [open source hardware](https://book.the-turing-way.org/reproducible-research/open/open-hardware) notes that users with the full design information can repair and maintain devices locally, which can extend their lifespan and reduce waste. The user-guide chapter of Colomb's [Hardware documentation Guide](https://open-make.github.io/Hardware-template-guide/) lists what documentation for users can cover: safety information, calibration, troubleshooting, maintenance schedules and component lifespan, repair, and disposal.
+
+Quality is a matter of whether the hardware works, and keeps working, for someone other than its author. A device that works in one lab may behave differently in another, or after a year of use. Documentation helps. Colomb's guide suggests testing and calibration instructions, a changelog that records what changed between versions, and notes on design choices, including what did not work. Release notes can also carry test results, which gives readers more confidence in a change. When helping a researcher choose a design, a librarian can ask: Is there a test or calibration procedure? Is there a version history? Who maintains the project?
+
+Safety needs particular care. The Turing Way chapter points out that makers are not always trained engineers and may not tell dangerous steps from safe ones, so documentation should say what is hazardous. Colomb's guide has safety information for both building and using hardware. Librarians are not safety reviewers. Before anyone builds or uses an unfamiliar design, the researcher should check with their lab or institutional safety office.
+
 ## What is shared in open science hardware?
 
 In open science, sharing hardware involves more than publishing a paper or uploading a schematic. Librarians can guide researchers toward documentation that lets other people reproduce the hardware.
@@ -149,6 +157,7 @@ You’re working with a researcher who wants to reuse an open hardware design fo
 - Good documentation includes: design files, bill of materials (BOM), source code or firmware (if applicable), assembly instructions, testing/calibration data, and a clear open license.
 - Librarians can support researchers by helping assess documentation completeness and encouraging early sharing, even before a design is finalized.
 - Not all “open” projects are reusable: many lack the documentation needed for others to replicate or adapt them.
+- Hardware has a life after the prototype: maintenance, repair, and disposal. Test procedures and a version history help others trust that a design works over time, and safety information needs particular care.
 - Documentation says what can be rebuilt. The next lesson covers the other half of reuse: what the license allows people to do with it.
 
 
