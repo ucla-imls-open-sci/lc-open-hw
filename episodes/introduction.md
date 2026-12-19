@@ -87,7 +87,7 @@ Edit the list if your group differs. A mix of terms participants probably know (
 
 ## Background: complex challenges, open opportunities
 
-The challenges we are facing in the 21st century call for a more democratic, collaborative, all hands on deck approach to science and technology. But to participate in research, people need tools. Ideally, tools that would allow anyone to locally pursue the research questions they are seeking to answer.
+The challenges we are facing in the 21st century call for a more democratic, collaborative, all hands on deck approach to science and technology. To take part in research, people need tools, ideally ones that let anyone pursue their own research questions locally.
 
 During the last decade, following the ideas of [free and open source software](https://en.wikipedia.org/wiki/Free_and_open-source_software) and seizing the opportunities opened by the [maker movement](https://en.wikipedia.org/wiki/Maker_culture), more and more people started building their own tools for research. Taking the “open” in open science one step further, they release their creations or modifications under open licenses, sharing them through different internet platforms so anyone can build, study, modify, or commercialize them.
 
@@ -140,9 +140,9 @@ There is not always one right answer. The point is to see which questions to ask
 
 Today, researchers in academia have a hard time making science hardware work for their own needs. Science tools can be considered what we call black boxes: we know what goes in and what we get back, but we have limited or no information on their internal workings or design. This is a significant problem for science in terms of reproducibility, but it also has other consequences.
 
-For scientists, black boxes are a problem because they make it difficult to source, maintain and adapt tools to different needs. Science often demands adapting experimental settings to new research questions; collaborative research with communities or citizen science projects often presents needs that were not originally conceived in the design of science hardware. The lack of access to blueprints combined with the niche, highly-specialized nature of science increases labs' dependence on centralized vendors; only some can afford the extra costs and delays.
+For scientists, black boxes are a problem because they make it difficult to source, maintain and adapt tools to different needs. Science often demands adapting experimental settings to new research questions; collaborative research with communities or citizen science projects often presents needs that were not originally conceived in the design of science hardware. The lack of access to blueprints combined with the niche, highly specialized nature of science increases labs' dependence on centralized vendors; only some can afford the extra costs and delays.
 
-Beyond customization, most of the tools used in research today are unevenly distributed. Science infrastructure is usually available to highly skilled experts, well-funded laboratories, and renowned institutions in countries with high investments in science and technology. For many scientists with limited budgets, access to the tools for research is hampered by prohibitive import taxes, lack of access to technical support, or inability to source spare parts. It becomes even more difficult for those communities aiming to participate in research in non-conventional settings, outside academia.
+Beyond customization, most of the tools used in research today are unevenly distributed. Science infrastructure is usually available to highly skilled experts, well-funded laboratories, and well-known institutions in countries with high investments in science and technology. For many scientists with limited budgets, access to the tools for research is hampered by prohibitive import taxes, lack of access to technical support, or inability to source spare parts. It becomes even more difficult for those communities aiming to participate in research in non-conventional settings, outside academia.
 
 ![Domains of open science, including open hardware, from the 2021 UNESCO Open Science Recommendation](fig/unesco.png)
 
@@ -172,7 +172,7 @@ There are several benefits of OSH, including:
 
 7. **Sustainability:** OSH designs can be more sustainable than proprietary products because they can be repaired and modified, extending the lifespan of the product and reducing waste. And in the case of the supplier going out of business, users and/or third party companies can keep systems running. 
 
-8. **Education:** OSH designs can be a valuable educational tool, allowing students and researchers to learn from it, and fully understand how a certain tool is capable of capturing data on specific phenomena/events. This in turn opens up the opportunity for the design of better experiments and better control of data being output by equipment. 
+8. **Education:** OSH designs can be a useful educational tool, allowing students and researchers to learn from it, and fully understand how a certain tool is capable of capturing data on specific phenomena/events. This in turn opens up the opportunity for the design of better experiments and better control of data being output by equipment. 
 
 ::::::::::::::::::::::::::::::::::::: callout
 
@@ -206,15 +206,15 @@ Identify three ways in which open science hardware aligns with library values of
 - Supports community-driven knowledge: OSH is often built and improved by communities, similar to how libraries value sharing knowledge openly.
 
 **PRESERVATION**
-- It documents everything: OSH projects usually include manuals, design files, parts lists, etc. That makes them easy to reproduce and store—just like libraries archive useful information.
+- It documents everything: OSH projects usually include manuals, design files, parts lists, etc. That makes them easy to reproduce and store, just like libraries archive useful information.
 
 - It keeps knowledge from disappearing: If a company stops making a tool, you’re stuck. But if it’s open, the design still exists and can be reused or repaired later.
 
 - Formats and licenses make reuse easier :Like how libraries like open formats (PDF, CSV, etc.), OSH encourages using accessible formats and clear licenses, so designs can be preserved and reused easily.
 
-- People can adapt and remix the designs: like preserving not just the object, but the idea behind it—so others can build new things from the old.
+- People can adapt and remix the designs: this preserves the idea behind the object, so others can build new things from the old.
 
-- It’s sustainable: by enabling repairs and upgrades instead of throwing things away, OSH supports long-term use and reduces waste—something libraries increasingly care about.
+- It’s sustainable: by enabling repairs and upgrades instead of throwing things away, OSH supports long-term use and reduces waste, which libraries increasingly care about.
 
 :::::::::::::::::::::::::::::::::
 :::::::::::::
@@ -223,7 +223,7 @@ Identify three ways in which open science hardware aligns with library values of
 
 ## Neuroscience: [Open Ephys](https://open-ephys.org/)
 
-Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort and fosters innovation across the global neuroscience community.
+Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort across the global neuroscience community.
 
 ![Open Ephys piece of equipment](fig/oe.jpg)
 
@@ -255,9 +255,9 @@ Many possible answers!
 
 ::::::::::::::::::::::: keypoints 
 
-- Open science hardware (OSH) makes scientific tools freely available to study, build, and adapt—supporting transparency and innovation.
+- Open science hardware (OSH) makes scientific tools freely available to study, build, and adapt, which supports transparency and innovation.
 - OSH addresses the limitations of proprietary “black box” tools by promoting reproducibility, accessibility, and customization.
-- It empowers researchers worldwide, especially those with limited resources, to participate in and contribute to science.
+- It lets researchers worldwide, especially those with limited resources, take part in and contribute to science.
 - Examples of open science hardware can be found in most academic fields, with salient examples in neuroscience, environmental monitoring and microscopy 
 - Recognizing an example is only the first step. The next lesson looks at what a project has to share before another person can reuse it.
 
