@@ -229,6 +229,7 @@
       <div class="accordion-body">
         <ul><li><a href="#multiple-ways-of-producing-open-science-hardware">Multiple ways of producing open science hardware</a></li>
 <li><a href="#from-idea-to-prototypes-and-more">From idea to prototypes and more</a></li>
+<li><a href="#after-the-first-prototype-life-cycle-quality-and-safety">After the first prototype: life cycle, quality, and safety</a></li>
 <li><a href="#what-is-shared-in-open-science-hardware">What is shared in open science hardware?</a></li>
 <li><a href="#barriers-in-open-hardware">Barriers in open hardware</a></li>
         </ul></div><!--/div.accordion-body-->
@@ -419,7 +420,7 @@ would ask to better assess their choice.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ul><li>Where do you plan to share the documentation? (A lab website, a
 repository, a wiki, and a journal article each reach different users, so
@@ -473,7 +474,7 @@ repository from the maker community</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <p>1 is D, 2 is A, 3 is C, 4 is B. The answers follow the descriptions
 above. Projects from different origins keep their documentation in
@@ -523,6 +524,33 @@ learning. Librarians can help by encouraging researchers to share early
 and by helping them organize and preserve that documentation, which
 makes hardware development more collaborative, discoverable, and
 reproducible.</p>
+</section><section><h2 class="section-heading" id="after-the-first-prototype-life-cycle-quality-and-safety">After the first prototype: life cycle, quality, and safety<a class="anchor" aria-label="anchor" href="#after-the-first-prototype-life-cycle-quality-and-safety"></a></h2>
+<hr class="half-width"><p>The path from prototype to product does not end the work. Someone has
+to maintain the hardware, repair it, and eventually dispose of it. Open
+designs can make this easier. The Turing Way chapter on <a href="https://book.the-turing-way.org/reproducible-research/open/open-hardware" class="external-link">open
+source hardware</a> notes that users with the full design information
+can repair and maintain devices locally, which can extend their lifespan
+and reduce waste. The user-guide chapter of Colomb’s <a href="https://open-make.github.io/Hardware-template-guide/" class="external-link">Hardware
+documentation Guide</a> lists what documentation for users can cover:
+safety information, calibration, troubleshooting, maintenance schedules
+and component lifespan, repair, and disposal.</p>
+<p>Quality is a matter of whether the hardware works, and keeps working,
+for someone other than its author. A device that works in one lab may
+behave differently in another, or after a year of use. Documentation
+helps. Colomb’s guide suggests testing and calibration instructions, a
+changelog that records what changed between versions, and notes on
+design choices, including what did not work. Release notes can also
+carry test results, which gives readers more confidence in a change.
+When helping a researcher choose a design, a librarian can ask: Is there
+a test or calibration procedure? Is there a version history? Who
+maintains the project?</p>
+<p>Safety needs particular care. The Turing Way chapter points out that
+makers are not always trained engineers and may not tell dangerous steps
+from safe ones, so documentation should say what is hazardous. Colomb’s
+guide has safety information for both building and using hardware.
+Librarians are not safety reviewers. Before anyone builds or uses an
+unfamiliar design, the researcher should check with their lab or
+institutional safety office.</p>
 </section><section><h2 class="section-heading" id="what-is-shared-in-open-science-hardware">What is shared in open science hardware?<a class="anchor" aria-label="anchor" href="#what-is-shared-in-open-science-hardware"></a></h2>
 <hr class="half-width"><p>In open science, sharing hardware involves more than publishing a
 paper or uploading a schematic. Librarians can guide researchers toward
@@ -593,7 +621,7 @@ questions would you ask to identify if the project is usable?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
   <h4 class="accordion-header" id="headingSolution3"> Possible answers </h4>
 </button>
-<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
+<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
 <div class="accordion-body">
 <ul><li>Is the documentation complete and clear?</li>
 <li>Is the license open and does it allow reuse and modification?</li>
@@ -625,6 +653,10 @@ completeness and encouraging early sharing, even before a design is
 finalized.</li>
 <li>Not all “open” projects are reusable: many lack the documentation
 needed for others to replicate or adapt them.</li>
+<li>Hardware has a life after the prototype: maintenance, repair, and
+disposal. Test procedures and a version history help others trust that a
+design works over time, and safety information needs particular
+care.</li>
 <li>Documentation says what can be rebuilt. The next lesson covers the
 other half of reuse: what the license allows people to do with it.</li>
 </ul></div>

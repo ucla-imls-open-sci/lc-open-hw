@@ -761,6 +761,8 @@ file format for 3D printing) or CSV (a plain-text table), and modular
 designs that work well with other systems. - Reusable: Complete
 documentation and clear licensing make it easy for others to build,
 adapt, and improve on the work.</p>
+<p>The best-practices episode covers how to deposit and cite a design,
+and where hardware does not yet fit repository metadata.</p>
 </div>
 </div>
 </div>
@@ -1006,7 +1008,7 @@ would ask to better assess their choice.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ul>
 <li>Where do you plan to share the documentation? (A lab website, a
@@ -1064,7 +1066,7 @@ repository from the maker community</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <p>1 is D, 2 is A, 3 is C, 4 is B. The answers follow the descriptions
 above. Projects from different origins keep their documentation in
@@ -1116,6 +1118,35 @@ learning. Librarians can help by encouraging researchers to share early
 and by helping them organize and preserve that documentation, which
 makes hardware development more collaborative, discoverable, and
 reproducible.</p>
+</section><section><h2 class="section-heading" id="after-the-first-prototype-life-cycle-quality-and-safety">After the first prototype: life cycle, quality, and safety<a class="anchor" aria-label="anchor" href="#after-the-first-prototype-life-cycle-quality-and-safety"></a>
+</h2>
+<hr class="half-width">
+<p>The path from prototype to product does not end the work. Someone has
+to maintain the hardware, repair it, and eventually dispose of it. Open
+designs can make this easier. The Turing Way chapter on <a href="https://book.the-turing-way.org/reproducible-research/open/open-hardware" class="external-link">open
+source hardware</a> notes that users with the full design information
+can repair and maintain devices locally, which can extend their lifespan
+and reduce waste. The user-guide chapter of Colomb’s <a href="https://open-make.github.io/Hardware-template-guide/" class="external-link">Hardware
+documentation Guide</a> lists what documentation for users can cover:
+safety information, calibration, troubleshooting, maintenance schedules
+and component lifespan, repair, and disposal.</p>
+<p>Quality is a matter of whether the hardware works, and keeps working,
+for someone other than its author. A device that works in one lab may
+behave differently in another, or after a year of use. Documentation
+helps. Colomb’s guide suggests testing and calibration instructions, a
+changelog that records what changed between versions, and notes on
+design choices, including what did not work. Release notes can also
+carry test results, which gives readers more confidence in a change.
+When helping a researcher choose a design, a librarian can ask: Is there
+a test or calibration procedure? Is there a version history? Who
+maintains the project?</p>
+<p>Safety needs particular care. The Turing Way chapter points out that
+makers are not always trained engineers and may not tell dangerous steps
+from safe ones, so documentation should say what is hazardous. Colomb’s
+guide has safety information for both building and using hardware.
+Librarians are not safety reviewers. Before anyone builds or uses an
+unfamiliar design, the researcher should check with their lab or
+institutional safety office.</p>
 </section><section><h2 class="section-heading" id="what-is-shared-in-open-science-hardware">What is shared in open science hardware?<a class="anchor" aria-label="anchor" href="#what-is-shared-in-open-science-hardware"></a>
 </h2>
 <hr class="half-width">
@@ -1190,7 +1221,7 @@ questions would you ask to identify if the project is usable?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
   <h4 class="accordion-header" id="headingSolution3"> Possible answers </h4>
 </button>
-<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
+<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
 <div class="accordion-body">
 <ul>
 <li>Is the documentation complete and clear?</li>
@@ -1225,6 +1256,10 @@ completeness and encouraging early sharing, even before a design is
 finalized.</li>
 <li>Not all “open” projects are reusable: many lack the documentation
 needed for others to replicate or adapt them.</li>
+<li>Hardware has a life after the prototype: maintenance, repair, and
+disposal. Test procedures and a version history help others trust that a
+design works over time, and safety information needs particular
+care.</li>
 <li>Documentation says what can be rebuilt. The next lesson covers the
 other half of reuse: what the license allows people to do with it.</li>
 </ul>
@@ -1370,7 +1405,7 @@ must be shared?</li>
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
   <h3 class="accordion-header" id="headingInstructor1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Instructor Note </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
 <div class="accordion-body">
 <p>Before moving on, ask the group: “What do you currently tell your
 researchers about licensing?” Use the answers to see where participants
@@ -1402,7 +1437,7 @@ each approach.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="section level3 accordion-body">
 <h3 id="copyleft-licenses">Copyleft licenses<a class="anchor" aria-label="anchor" href="#copyleft-licenses"></a>
 </h3>
@@ -1500,7 +1535,7 @@ license fits the project.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Possible answers </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <ul>
 <li>Projects in the Open Hardware repository (<a href="https://ohwr.org/" class="external-link uri">https://ohwr.org/</a>)</li>
@@ -1821,6 +1856,53 @@ publish their process as well as their results.</p>
 </div>
 </div>
 </div>
+</section><section><h2 class="section-heading" id="documentation-also-builds-community">Documentation also builds community<a class="anchor" aria-label="anchor" href="#documentation-also-builds-community"></a>
+</h2>
+<hr class="half-width">
+<p>Documentation explains how to build something. It also tells other
+people who a project is for, how to take part, and what recognition
+contributors can expect. The community-building chapter of Julien
+Colomb’s <a href="https://open-make.github.io/Hardware-template-guide/" class="external-link">Hardware
+documentation Guide</a> suggests thinking early about everyone who may
+touch the hardware: users, contributors, manufacturers, and the people
+who will eventually maintain, repair, and recycle it. The guide also
+notes that most open hardware communities are local, and that a project
+may not need a community to succeed.</p>
+<p>What helps a community can be small or large. It can be a note on
+work culture in the README, or a code of conduct, contribution
+guidelines, and a statement of how decisions are made. Replication
+tutorials, workshops, and training materials matter more for hardware
+than for software, especially when people will build the device
+themselves or use it for teaching. The Turing Way chapter on <a href="https://book.the-turing-way.org/reproducible-research/open/open-hardware" class="external-link">open
+source hardware</a> adds a practical reason to document well: other
+people can replicate a design exactly or adapt it, and the author’s
+future self counts as one of those collaborators.</p>
+<p>A question librarians can ask a researcher: who else could take part
+in this project, and what would you want them to do?</p>
+</section><section><h2 class="section-heading" id="depositing-and-citing-open-hardware">Depositing and citing open hardware<a class="anchor" aria-label="anchor" href="#depositing-and-citing-open-hardware"></a>
+</h2>
+<hr class="half-width">
+<p>A project on a git forge can change or disappear. Librarians already
+know how to help researchers keep a stable copy. Zenodo and
+institutional repositories can hold a snapshot of the hardware
+documentation and issue a persistent identifier such as a DOI. Zenodo
+can also archive a release from a GitHub project and give that version
+its own DOI, according to the Turing Way. A snapshot with a DOI gives
+other people something to cite.</p>
+<p>Repository metadata does not fit hardware well yet. <a href="https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/resourceTypeGeneral/" class="external-link">DataCite</a>
+is a metadata schema used for research-output DOIs, and it has no
+resource type for a hardware design. Its <code>Instrument</code> type is
+meant for the individual physical device, and its documentation says a
+digital description or design of an instrument is not an instrument. A
+researcher who deposits a design has to choose the closest available
+type and say in the description what the files are. The Turing Way notes
+that there is no recommendation for citing hardware yet, and suggests
+treating it like other research outputs.</p>
+<p>For researchers who worry that sharing early means being scooped, a
+citable deposit is a way to show who did the work. Sharing also lets
+others build on a design in ways its author did not expect. The RDA <a href="https://www.rd-alliance.org/groups/fair-principles-research-hardware/" class="external-link">FAIR
+Principles for Research Hardware group</a> works on how FAIR applies to
+hardware.</p>
 <div id="challenge-2-guiding-compass" class="callout challenge">
 <div class="callout-square">
 <i class="callout-icon" data-feather="zap"></i>
@@ -1884,6 +1966,12 @@ does not show that a design is usable, so check the documentation and
 license as well.</li>
 <li>Even early-stage sharing of ideas, trade-offs, and decisions can
 support transparency, collaboration, and reuse.</li>
+<li>Documentation can also build a community: it says who the project is
+for, how to take part, and what recognition contributors get.</li>
+<li>A snapshot of the documentation in Zenodo or an institutional
+repository gives a design a DOI that people can cite. DataCite has no
+resource type for a hardware design yet, so the description has to say
+what the files are.</li>
 <li>When a search or an assessment leaves questions, the project
 community is often the best place to ask. The next lesson covers which
 communities to point researchers toward.</li>
@@ -2143,7 +2231,7 @@ typically asked.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <p>Any of the communities listed above, or any new ones brought by
 learners.</p>
@@ -2280,7 +2368,7 @@ might OSH fit in or expand your existing work?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <p>Free answers</p>
 </div>
