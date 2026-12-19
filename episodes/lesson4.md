@@ -68,7 +68,9 @@ Academics often reuse, develop and publish open hardware prototypes. This is bec
 
 Finally, signs of community engagement—such as active GitHub issues, user feedback, or visible updates—can indicate that a project is maintained and evolving. Evidence of testing or calibration data further strengthens confidence in the hardware’s reliability. And, as with any research tool, accessibility matters: designs that rely on widely available and affordable components are more likely to be usable across diverse settings. By combining these criteria, librarians can help researchers identify open hardware projects that are not only open in theory but truly usable in practice.
 
-![Source: Jérémy Bonvoisin and Robert Mies. Measuring openness in open source hardware with the open-o-meter. Procedia CIRP, 78:388–393, 2018.](fig/meter.png)
+![The Open-o-Meter, a scale from 0 to 8 where a project gains one point for each of eight items it provides, in this order: an OSH-compatible license, CAD files, a bill of materials, assembly instructions, original files, a version control system, a contribution guide and an issue tracking system. A score of 8 means the project follows the best practices of open source hardware, 0 means it does not seem open at all, and 1 to 7 means it is on its way.](fig/meter.png)
+
+Source: Jérémy Bonvoisin and Robert Mies. Measuring openness in open source hardware with the open-o-meter. Procedia CIRP, 78:388–393, 2018. The scale is a quick checklist of what a project shares. It does not measure safety or performance.
 
 ::: challenge 
 
@@ -134,9 +136,10 @@ Based on the “Questions to ask before sharing” section, create a short guide
 ::: keypoints 
 
 - There is no single catalogue of OSH. A repeatable search route (clarify the need, OSHWA list, platforms, journals, code forges, then check the candidates) helps librarians find designs, and sometimes the honest answer is that none exist.
-- OSH projects are shared on a range of platforms—GitHub, GitLab, Hackaday.io, Wikifactory, academic journals, and institutional repositories—all with different strengthts
+- OSH projects are shared on a range of platforms—GitHub, GitLab, Hackaday.io, Wikifactory, academic journals, and institutional repositories—all with different strengths
 - A well-documented OSH project should include at least: A README file,  design files in open formats, bill of materials (BOM), assembly/testing instructions, open licensing
 - Visible community engagement (e.g. GitHub issues, forum interactions, feedback) is a strong signal of project health and usability.
 - Even early-stage sharing—of ideas, trade-offs, and decisions—can foster transparency, collaboration, and reuse.
+- When a search or an assessment leaves questions, the project community is often the best place to ask. The next lesson covers which communities to point researchers toward.
 
 :::

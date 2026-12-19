@@ -22,7 +22,7 @@ exercises: 10
 
 Open science hardware is created through a variety of pathways, reflecting the wide range of people and institutions engaged in science. As a result, documentation can be found in multiple, and often non-academic, publication venues. 
 
-Some designs emerge from DIY or maker communities, where individuals use accessible digital fabrication tools—such as 3D printers or microcontrollers—to develop adaptable solutions. Other hardware originates in academic and research institutions, often in response to specific scientific needs. In these cases, researchers may document and share their work through scholarly publications or institutional repositories. 
+Some designs emerge from DIY (do-it-yourself) or maker communities, where individuals use accessible digital fabrication tools—such as 3D printers or microcontrollers—to develop adaptable solutions. Other hardware originates in academic and research institutions, often in response to specific scientific needs. In these cases, researchers may document and share their work through scholarly publications or institutional repositories. 
 
 There are also collaborative efforts, such as hackathons or international gatherings like GOSH (Gathering for Open Science Hardware), where interdisciplinary teams co-develop tools with input from scientists, engineers, educators, and community members. These communities often run their own forums, where documentation can be found either in repositories or websites/wikis.
 
@@ -99,7 +99,7 @@ In the context of open science, sharing hardware goes beyond publishing a paper 
 
 For a design to be truly open and reusable, it must include a comprehensive set of materials. The core “source” in open hardware typically consists of what we call design files that describe how the hardware is built. 
 
-Depending on the nature of the hardware, the design files can include circuit diagrams, CAD models, layout plans, files for 3D-printing or more. If the project includes programmable elements, source code or firmware should also be shared. 
+Depending on the nature of the hardware, the design files can include circuit diagrams, CAD (computer-aided design) models, layout plans, files for 3D-printing or more. If the project includes programmable elements, source code or firmware should also be shared. 
 
 Open hardware should include a detailed bill of materials (BOM), outlining every component needed, along with technical specifications and sources. Assembly instructions, often with visual aids or videos, guide users through construction and setup. Well-documented projects often include information on testing and calibration, helping users assess the tool’s performance. 
 
@@ -137,7 +137,7 @@ You’re working with a researcher who wants to reuse an open hardware design fo
 - Is there community support or a place to ask questions?
 - Is the design up to date?
 - Is it adaptable to your lab’s specific needs or constraints?
-– Was it developed in a reliable context (e.g., research lab, maker community, company)?
+- Was it developed in a reliable context (e.g., research lab, maker community, company)?
 
 ::::
 ::::
@@ -149,6 +149,7 @@ You’re working with a researcher who wants to reuse an open hardware design fo
 - Good documentation includes: design files, bill of materials (BOM), source code or firmware (if applicable), assembly instructions, testing/calibration data, and a clear open license.
 - Librarians can support researchers by helping assess documentation completeness and encouraging early sharing—even before a design is finalized.
 - Not all “open” projects are truly reusable—many lack the documentation needed for others to replicate or adapt them.
+- Documentation says what can be rebuilt. The next lesson covers the other half of reuse: what the license allows people to do with it.
 
 
 ::::

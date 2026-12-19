@@ -28,6 +28,5 @@ After taking this lesson, librarians will be able to:
 
 Technical knowledge on software, hardware or engineering disciplines is not a requirement for taking this lesson. Familiarity with open science concepts and practices is not a requirement but will definitely make things easier.
 
-No setup is required for this lesson.
 
 :::::::::::::::::::::
