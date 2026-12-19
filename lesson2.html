@@ -336,7 +336,7 @@
       </div>
     </nav><main id="main-content" class="main-content"><div class="container lesson-content">
         <h1>Lesson 2: How does open science hardware work?</h1>
-        <p>Last updated on 2026-10-05 |
+        <p>Last updated on 2026-12-19 |
 
         <a href="https://github.com/ucla-imls-open-sci/lc-open-hw/edit/main/episodes/lesson2.md" class="external-link">Edit this page <i aria-hidden="true" data-feather="edit"></i></a></p>
 
@@ -364,8 +364,8 @@
 <div class="card-body">
 <div class="inner bordered">
 <h3 class="card-title">Objectives</h3>
-<ul><li>Describe how the diversity of open science hardware projects affects
-what documentation they need.</li>
+<ul><li>Explain why different open science hardware projects need different
+documentation.</li>
 <li>Identify the main elements of an open science hardware project and
 use them to assess whether a design is reusable.</li>
 </ul></div>
@@ -415,26 +415,69 @@ would ask to better assess their choice.</p>
 <div id="accordionSolution1" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
-  <h4 class="accordion-header" id="headingSolution1">
-  Some possible answers
-  </h4>
+  <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
 <div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
-<ul><li>Where do you plan to share the documentation?</li>
-<li>Who is the intended audience or user community for your sensor?</li>
-<li>What kind of documentation have you prepared?</li>
+<ul><li>Where do you plan to share the documentation? (A lab website, a
+repository, a wiki, and a journal article each reach different users, so
+the venue shapes how complete the documentation must be.)</li>
+<li>Who is the intended audience or user community for your sensor? (The
+audience decides how much background the instructions must assume.)</li>
+<li>What kind of documentation have you prepared? (This shows the gap
+between what exists and what someone needs to rebuild the sensor.)</li>
 <li>Are you collaborating with any community or platform that supports
-open science hardware?</li>
+open science hardware? (Communities often have their own documentation
+norms and can help close gaps.)</li>
 <li>Have you chosen a license that allows others to freely reuse and
-adapt your design?</li>
+adapt your design? (Without an open license, others cannot legally reuse
+the design, however complete it is.)</li>
 <li>Are you considering publishing your work in a formal or informal
-venue?</li>
+venue? (Formal venues expect a written account. Informal ones may only
+hold files, so the documentation must stand on its own.)</li>
 <li>Are you aiming to make the sensor easy to reproduce using accessible
-tools?</li>
+tools? (This decides whether the bill of materials and assembly steps
+must avoid specialized equipment.)</li>
 <li>Would users need specialized equipment or knowledge to build or use
-the sensor?</li>
+the sensor? (If so, the documentation needs to say what is required and
+where to get it.)</li>
 </ul></div>
+</div>
+</div>
+</div>
+<div id="check-your-understanding-who-documents-what" class="callout challenge">
+<div class="callout-square">
+<i class="callout-icon" data-feather="zap"></i>
+</div>
+<span class="callout-header">Challenge</span>
+<div id="check-your-understanding-who-documents-what" class="callout-inner">
+<h3 class="callout-title">Check your understanding: Who documents
+what?</h3>
+<div class="callout-content">
+<p>Match each project origin to the place where you would most likely
+find its documentation.</p>
+<ol style="list-style-type: decimal"><li>A design from a maker community that uses 3D printers</li>
+<li>A design from an academic lab</li>
+<li>A tool built at a hackathon or a GOSH gathering</li>
+<li>A design released by a company under an open license</li>
+</ol><p>A. A publication or an institutional repository B. The company’s
+website C. A community forum, repository, or wiki D. A project page or
+repository from the maker community</p>
+</div>
+</div>
+</div>
+<div id="accordionSolution2" class="accordion challenge-accordion accordion-flush">
+<div class="accordion-item">
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
+  <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
+</button>
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div class="accordion-body">
+<p>1 is D, 2 is A, 3 is C, 4 is B. The answers follow the descriptions
+above. Projects from different origins keep their documentation in
+different places, which is why a librarian has to ask where a project
+came from before looking for its files.</p>
+</div>
 </div>
 </div>
 </div>
@@ -547,14 +590,12 @@ questions would you ask to identify if the project is usable?</p>
 </div>
 </div>
 </div>
-<div id="accordionSolution2" class="accordion challenge-accordion accordion-flush">
+<div id="accordionSolution3" class="accordion challenge-accordion accordion-flush">
 <div class="accordion-item">
-<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
-  <h4 class="accordion-header" id="headingSolution2">
-  Possible answers
-  </h4>
+<button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
+  <h4 class="accordion-header" id="headingSolution3"> Possible answers </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
 <div class="accordion-body">
 <ul><li>Is the documentation complete and clear?</li>
 <li>Is the license open and does it allow reuse and modification?</li>
@@ -653,8 +694,8 @@ any links that you are not going to use.
   "url": "https://ucla-imls-open-sci.github.io/lc-open-hw/lesson2.html",
   "identifier": "https://ucla-imls-open-sci.github.io/lc-open-hw/lesson2.html",
   "dateCreated": "2025-06-06",
-  "dateModified": "2026-10-05",
-  "datePublished": "2026-12-15"
+  "dateModified": "2026-12-19",
+  "datePublished": "2026-12-19"
 }
 
   </script><script>
