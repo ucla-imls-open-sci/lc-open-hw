@@ -138,6 +138,6 @@ Find an example of a project using CERN-OHL and summarize why this license fits 
 -   Licensing grants others the legal rights to use, modify, and redistribute a design.
 -   OSH projects often involve multiple license layers—for hardware designs, documentation, software, and firmware.
 -   Two main types of open licenses: Copyleft (e.g. CERN-OHL-S, TAPR OHL), requiring that any derivatives are shared under the same license; Permissive (e.g. Solderpad, CERN-OHL-P), allowing broad reuse with minimal restrictions, including in proprietary contexts.
--   The CERN Open Hardware Licence v2 is the most used one, and offers three variants (Strong, Weak, Permissive) to suit different openness levels.
+-   The CERN Open Hardware Licence v2 is one of the most widely used open hardware licenses, and offers three variants (Strong, Weak, Permissive) to suit different openness levels.
 -   Not all Creative Commons licenses are truly open source—those with NC (Non-Commercial) or ND (No Derivatives) clauses restrict reuse and are not suitable for OSH.
 :::

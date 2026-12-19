@@ -129,7 +129,7 @@ Discuss each case with a neighbour. Is it open hardware? What would you need to 
 1.  The scans are a digital file, and the printed shells are copies of a natural object, not a designed device. Whether it is "hardware" depends on what you mean by the word, and the licence on the scans matters. It is a good example of the edge of the definition.
 2.  Open software on closed hardware is not open hardware. Files available only on request are a barrier to the freedom to study, modify, make and share.
 3.  Licenses with non-commercial clauses are not considered open source (see Lesson 3), so this project would not meet the OSHWA definition.
-4.  RISC-V is a specification, not a physical device, so it does not match the UNESCO definition of a physical object. It is open hardware in the chip design sense, and shows how much the word covers.
+4.  RISC-V is a specification for how a chip's processor works, not a finished chip. Ask what the specification makes open, and what design information someone would still need to build a working chip from it. Whether it counts as open hardware depends on how you read definitions that speak of the design specifications of a physical object, and this is a case where an expert may decide. It shows how much the word covers.
 
 There is not always one right answer. The point is to see which questions to ask.
 
@@ -162,9 +162,9 @@ There are several benefits of OSH, including:
 
 2. **Replicability:** Open Source Hardware designs can be replicated, allowing for verification and reproduction of experiments and data. Moreover, users can have much better control on the calibration of their devices, boosting replicability even further.
 
-3. **Innovation:** By making OSH designs open source, others can collaborate on the design process leading to faster development, better products, and a larger user base for OSH instruments. Everyone benefits, as new designs do not need to start from scratch and designers of original instruments get access to derivatives of their work without having to develop things themselves.
+3. **Innovation:** By making OSH designs open source, others can collaborate on the design process leading to faster development, better products, and a larger user base for OSH instruments. New designs do not need to start from scratch, and designers of original instruments can learn from derivatives of their work when others choose to share them. Some licenses require derivatives to be shared and others do not (see Lesson 3).
 
-4. **Accessibility:** OSH can make research more accessible, inclusive and diverse as the availability of designs allow anyone, anywhere to replicate and use hardware to test emerging ideas, and collect data, independently from who and/or where they are.
+4. **Accessibility:** OSH can make research more accessible, inclusive and diverse as open designs remove the permission barrier and let more people replicate and use hardware to test emerging ideas and collect data. Cost, materials, skills and access to equipment can still limit who is able to build a given design.
 
 5. **Flexibility:** OSH allows researchers to quickly put together designs to test new research questions in an accessible way. With less risk, researchers can explore a new direction before committing more resources or using shared facilities that imply greater bureaucracy. Using rapid prototyping tools and open source licences scientists can adapt their experiments to their needs, and share these changes so others can do the same.
 
@@ -180,7 +180,7 @@ How does OSH align with FAIR principles?
 
 People in the community are working towards alignment with FAIR, to make OSH:
 - Findable: Projects are shared with searchable metadata on open platforms.
-- Accessible: Designs are available online under open licenses—no paywalls or restrictions.
+- Accessible: Designs can be retrieved online, with clear conditions for access. In FAIR, "accessible" does not mean unrestricted. Open hardware goes further by requiring an open license.
 - Interoperable: Uses standard, widely accepted formats like STL or CSV, and modular designs that work well with other systems.
 - Reusable: Complete documentation and clear licensing make it easy for others to build, adapt, and improve on the work.
 
@@ -197,7 +197,7 @@ Identify three ways in which open science hardware aligns with library values of
 ## Possible answers
  
 **ACCESS**
-- It makes science tools available to more people: Just like libraries help people access books and info for free, OSH makes lab equipment and tools available without needing to buy expensive commercial stuff.
+- It makes science tools available to more people: Just like libraries help people access books and info for free, OSH can make lab equipment and tools available without needing to buy expensive commercial stuff, although building one still takes parts, time and skills, and the total cost varies.
 
 - Helps level the playing field: A small university or school with limited funds can build tools using OSH designs, giving more people a chance to do real science.
 

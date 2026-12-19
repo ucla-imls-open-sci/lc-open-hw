@@ -82,7 +82,7 @@ Write down where you looked, which steps gave results, and which candidate desig
 
 ## What to expect
 
-- Most people find the OSHWA list and the journals the quickest route to well-documented designs, and code forges give the most results but the most variable quality.
+- The OSHWA list and the journals are good places to start for well-documented designs, while code forges can give more results of more variable quality. Your own search may turn out differently.
 - A good write-up names the candidates, links to each, and says which checks (documentation, license, community activity) each one passes.
 - It is a valid outcome to find no suitable design, or only partly documented ones. Say so and suggest next steps, such as asking the project's authors or searching with different terms.
 - Platform assessments will differ. Repositories such as GitHub need some familiarity with version control, while hardware platforms and journal articles are usually easier for non-experts to read.
@@ -136,7 +136,7 @@ Based on the “Questions to ask before sharing” section, create a short guide
 - There is no single catalogue of OSH. A repeatable search route (clarify the need, OSHWA list, platforms, journals, code forges, then check the candidates) helps librarians find designs, and sometimes the honest answer is that none exist.
 - OSH projects are shared on a range of platforms—GitHub, GitLab, Hackaday.io, Wikifactory, academic journals, and institutional repositories—all with different strengthts
 - A well-documented OSH project should include at least: A README file,  design files in open formats, bill of materials (BOM), assembly/testing instructions, open licensing
-- Visible community engagement (e.g. GitHub issues, forum interactions, feedback) is a strong signal of project health and usability.
+- Visible community engagement (e.g. GitHub issues, forum interactions, feedback) can be one clue that a project is maintained. It does not show that a design is usable, so check the documentation and license as well.
 - Even early-stage sharing—of ideas, trade-offs, and decisions—can foster transparency, collaboration, and reuse.
 
 :::

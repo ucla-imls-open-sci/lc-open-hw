@@ -99,8 +99,7 @@ OSHWA (Open Source Hardware Association) – An organization that promotes open 
 
 Permissive license – A license that allows broad reuse, including commercial and proprietary applications, without requiring derivatives to be shared openly (e.g. CERN-OHL-P).
 
-Platform (repository) – An online space where hardware designs and documentation are shared, such as OSF, Wikifactory, or the CERN Open 
-Hardware Repository.
+Platform – An online service where hardware designs and documentation are hosted and shared, such as OSF, Wikifactory, or the CERN Open Hardware Repository. A repository is a collection of one project's files that lives on a platform.
 
 Prototype – An early-stage version of a hardware tool, used to test features and ideas. Typically rough and not fully documented.
 
@@ -108,9 +107,9 @@ Public Lab – A community and platform focused on environmental and community s
 
 README – A basic file in most OSH projects that provides an overview of the project, how to build or use it, and where to find related resources.
 
-Reproducibility – The ability to repeat an experiment or rebuild a hardware tool using the same materials and procedures, essential for scientific rigor.
+Reproducibility – In this lesson, the ability to rebuild a hardware tool from its open documentation, or to repeat an experiment with the same materials and procedures. Disciplines use the word in different ways.
 
-Replicability – The extent to which a tool or experiment can be reproduced independently with the same results, often used interchangeably with reproducibility.
+Replicability – The extent to which a tool or experiment can be repeated independently and give consistent results. Some fields use this word and reproducibility interchangeably. Rebuilding a device is not the same as repeating a measurement, and neither is the same as reproducing a research finding.
 
 Schematic – A diagram that represents the elements and connections in an electronic circuit, often part of OSH documentation.
 
