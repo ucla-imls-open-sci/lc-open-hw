@@ -630,9 +630,13 @@ make and share.</li>
 <li>Licenses with non-commercial clauses are not considered open source
 (see Lesson 3), so this project would not meet the OSHWA
 definition.</li>
-<li>RISC-V is a specification, not a physical device, so it does not
-match the UNESCO definition of a physical object. It is open hardware in
-the chip design sense, and shows how much the word covers.</li>
+<li>RISC-V is a specification for how a chip’s processor works, not a
+finished chip. Ask what the specification makes open, and what design
+information someone would still need to build a working chip from it.
+Whether it counts as open hardware depends on how you read definitions
+that speak of the design specifications of a physical object, and this
+is a case where an expert may decide. It shows how much the word
+covers.</li>
 </ol>
 <p>There is not always one right answer. The point is to see which
 questions to ask.</p>
@@ -703,13 +707,15 @@ further.</p></li>
 <li><p><strong>Innovation:</strong> By making OSH designs open source,
 others can collaborate on the design process leading to faster
 development, better products, and a larger user base for OSH
-instruments. Everyone benefits, as new designs do not need to start from
-scratch and designers of original instruments get access to derivatives
-of their work without having to develop things themselves.</p></li>
+instruments. New designs do not need to start from scratch, and
+designers of original instruments can learn from derivatives of their
+work when others choose to share them. Some licenses require derivatives
+to be shared and others do not (see Lesson 3).</p></li>
 <li><p><strong>Accessibility:</strong> OSH can make research more
-accessible, inclusive and diverse as the availability of designs allow
-anyone, anywhere to replicate and use hardware to test emerging ideas,
-and collect data, independently from who and/or where they are.</p></li>
+accessible, inclusive and diverse as open designs remove the permission
+barrier and let more people replicate and use hardware to test emerging
+ideas and collect data. Cost, materials, skills and access to equipment
+can still limit who is able to build a given design.</p></li>
 <li><p><strong>Flexibility:</strong> OSH allows researchers to quickly
 put together designs to test new research questions in an accessible
 way. With less risk, researchers can explore a new direction before
@@ -747,12 +753,14 @@ equipment.</p></li>
 <p>How does OSH align with FAIR principles?</p>
 <p>People in the community are working towards alignment with FAIR, to
 make OSH: - Findable: Projects are shared with searchable metadata on
-open platforms. - Accessible: Designs are available online under open
-licenses—no paywalls or restrictions. - Interoperable: Uses standard,
-widely accepted formats like STL (a common file format for 3D printing)
-or CSV (a plain-text table), and modular designs that work well with
-other systems. - Reusable: Complete documentation and clear licensing
-make it easy for others to build, adapt, and improve on the work.</p>
+open platforms. - Accessible: Designs can be retrieved online, with
+clear conditions for access. In FAIR, “accessible” does not mean
+unrestricted. Open hardware goes further by requiring an open license. -
+Interoperable: Uses standard, widely accepted formats like STL (a common
+file format for 3D printing) or CSV (a plain-text table), and modular
+designs that work well with other systems. - Reusable: Complete
+documentation and clear licensing make it easy for others to build,
+adapt, and improve on the work.</p>
 </div>
 </div>
 </div>
@@ -778,8 +786,9 @@ library values of access and preservation.</p>
 <div class="accordion-body">
 <p><strong>ACCESS</strong> - It makes science tools available to more
 people: Just like libraries help people access books and info for free,
-OSH makes lab equipment and tools available without needing to buy
-expensive commercial stuff.</p>
+OSH can make lab equipment and tools available without needing to buy
+expensive commercial stuff, although building one still takes parts,
+time and skills, and the total cost varies.</p>
 <ul>
 <li><p>Helps level the playing field: A small university or school with
 limited funds can build tools using OSH designs, giving more people a
@@ -997,7 +1006,7 @@ would ask to better assess their choice.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <ul>
 <li>Where do you plan to share the documentation? (A lab website, a
@@ -1055,7 +1064,7 @@ repository from the maker community</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <p>1 is D, 2 is A, 3 is C, 4 is B. The answers follow the descriptions
 above. Projects from different origins keep their documentation in
@@ -1181,7 +1190,7 @@ questions would you ask to identify if the project is usable?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution3" aria-expanded="false" aria-controls="collapseSolution3">
   <h4 class="accordion-header" id="headingSolution3"> Possible answers </h4>
 </button>
-<div id="collapseSolution3" class="accordion-collapse collapse" aria-labelledby="headingSolution3" data-bs-parent="#accordionSolution3">
+<div id="collapseSolution3" class="accordion-collapse collapse" data-bs-parent="#accordionSolution3" aria-labelledby="headingSolution3">
 <div class="accordion-body">
 <ul>
 <li>Is the documentation complete and clear?</li>
@@ -1361,7 +1370,7 @@ must be shared?</li>
 <button class="accordion-button instructor-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseInstructor1" aria-expanded="false" aria-controls="collapseInstructor1">
   <h3 class="accordion-header" id="headingInstructor1">  <div class="note-square"><i aria-hidden="true" class="callout-icon" data-feather="edit-2"></i></div> Instructor Note </h3>
 </button>
-<div id="collapseInstructor1" class="accordion-collapse collapse" data-bs-parent="#accordionInstructor1" aria-labelledby="headingInstructor1">
+<div id="collapseInstructor1" class="accordion-collapse collapse" aria-labelledby="headingInstructor1" data-bs-parent="#accordionInstructor1">
 <div class="accordion-body">
 <p>Before moving on, ask the group: “What do you currently tell your
 researchers about licensing?” Use the answers to see where participants
@@ -1393,7 +1402,7 @@ each approach.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Some possible answers </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="section level3 accordion-body">
 <h3 id="copyleft-licenses">Copyleft licenses<a class="anchor" aria-label="anchor" href="#copyleft-licenses"></a>
 </h3>
@@ -1491,7 +1500,7 @@ license fits the project.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Possible answers </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
 <div class="accordion-body">
 <ul>
 <li>Projects in the Open Hardware repository (<a href="https://ohwr.org/" class="external-link uri">https://ohwr.org/</a>)</li>
@@ -1517,9 +1526,9 @@ designs, documentation, software, and firmware.</li>
 OHL), requiring that any derivatives are shared under the same license;
 Permissive (e.g. Solderpad, CERN-OHL-P), allowing broad reuse with
 minimal restrictions, including in proprietary contexts.</li>
-<li>The CERN Open Hardware Licence v2 is the most used one, and offers
-three variants (Strong, Weak, Permissive) to suit different openness
-levels.</li>
+<li>The CERN Open Hardware Licence v2 is one of the most widely used
+open hardware licenses, and offers three variants (Strong, Weak,
+Permissive) to suit different openness levels.</li>
 <li>Not all Creative Commons licenses are open source: those with NC
 (Non-Commercial) or ND (No Derivatives) clauses restrict reuse and are
 not suitable for OSH.</li>
@@ -1750,9 +1759,9 @@ able to understand, access and reuse projects hosted there?</p>
 <div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
 <div class="accordion-body">
 <ul>
-<li>Most people find the OSHWA list and the journals the quickest route
-to well-documented designs, and code forges give the most results but
-the most variable quality.</li>
+<li>The OSHWA list and the journals are good places to start for
+well-documented designs, while code forges can give more results of more
+variable quality. Your own search may turn out differently.</li>
 <li>A good write-up names the candidates, links to each, and says which
 checks (documentation, license, community activity) each one
 passes.</li>
@@ -1870,8 +1879,9 @@ repositories), all with different strengths</li>
 file, design files in open formats, bill of materials (BOM),
 assembly/testing instructions, open licensing</li>
 <li>Visible community engagement (e.g. GitHub issues, forum
-interactions, feedback) is a strong signal of project health and
-usability.</li>
+interactions, feedback) can be one clue that a project is maintained. It
+does not show that a design is usable, so check the documentation and
+license as well.</li>
 <li>Even early-stage sharing of ideas, trade-offs, and decisions can
 support transparency, collaboration, and reuse.</li>
 <li>When a search or an assessment leaves questions, the project
@@ -2133,7 +2143,7 @@ typically asked.</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution1" aria-expanded="false" aria-controls="collapseSolution1">
   <h4 class="accordion-header" id="headingSolution1"> Show me the solution </h4>
 </button>
-<div id="collapseSolution1" class="accordion-collapse collapse" aria-labelledby="headingSolution1" data-bs-parent="#accordionSolution1">
+<div id="collapseSolution1" class="accordion-collapse collapse" data-bs-parent="#accordionSolution1" aria-labelledby="headingSolution1">
 <div class="accordion-body">
 <p>Any of the communities listed above, or any new ones brought by
 learners.</p>
@@ -2162,11 +2172,12 @@ don’t involve new inventions. You can also encourage researchers to
 attend virtual gatherings or community calls, where they can meet others
 working on similar challenges and learn how knowledge and tools
 circulate outside traditional publication venues.</p>
-<p>Reminding researchers that OSH communities are collaborative—not
-competitive—spaces can reduce hesitation and help build confidence. You
-might suggest starting with a “lurking” phase (reading discussions,
-reviewing existing posts), followed by small contributions, and
-eventually deeper participation if they feel comfortable.</p>
+<p>Reminding researchers that many OSH communities are collaborative
+spaces, and that experiences differ between communities, can reduce
+hesitation and help build confidence. You might suggest starting with a
+“lurking” phase (reading discussions, reviewing existing posts),
+followed by small contributions, and eventually deeper participation if
+they feel comfortable.</p>
 </section><section><h2 class="section-heading" id="where-libraries-and-universities-already-support-osh">Where libraries and universities already support OSH<a class="anchor" aria-label="anchor" href="#where-libraries-and-universities-already-support-osh"></a>
 </h2>
 <hr class="half-width">
@@ -2269,7 +2280,7 @@ might OSH fit in or expand your existing work?</p>
 <button class="accordion-button solution-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseSolution2" aria-expanded="false" aria-controls="collapseSolution2">
   <h4 class="accordion-header" id="headingSolution2"> Show me the solution </h4>
 </button>
-<div id="collapseSolution2" class="accordion-collapse collapse" aria-labelledby="headingSolution2" data-bs-parent="#accordionSolution2">
+<div id="collapseSolution2" class="accordion-collapse collapse" data-bs-parent="#accordionSolution2" aria-labelledby="headingSolution2">
 <div class="accordion-body">
 <p>Free answers</p>
 </div>
@@ -2292,8 +2303,8 @@ lowering entry barriers</li>
 <li>OSH communities value all types of contributions, from bug fixes and
 documentation improvements to new use cases and adaptations.</li>
 <li>Many researchers hesitate to engage; librarians can help normalize
-participation and foster confidence by highlighting that OSH is
-collaborative, not competitive.</li>
+participation and build confidence by highlighting that many OSH
+communities are collaborative and welcome small contributions.</li>
 <li>Your library can support open communities through referrals,
 programming, infrastructure, or peer learning.</li>
 </ul>
