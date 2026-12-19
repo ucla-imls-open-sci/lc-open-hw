@@ -121,6 +121,7 @@ Discuss each case with a neighbour. For each one, give a verdict (open hardware,
 2.  A lab publishes the code for a sensor, but the circuit design files are only available "on request".
 3.  A project shares its design files, but under a license that forbids commercial use.
 4.  RISC-V is an open specification for computer chips, developed at UC Berkeley. Anyone can build chips from it.
+5.  A university lab publishes a low-cost water sampler on a public repository. The post includes the editable CAD files and print-ready STL files, a bill of materials, assembly instructions, and the firmware, all under the CERN-OHL-P license.
 
 ::::::::::::::::: solution
 
@@ -134,8 +135,9 @@ The verdicts below follow the [OSHWA Open Source Hardware Definition](https://ww
 | 2. Code public, circuit files "on request" | Not open hardware as described. | The definition asks for design files plus a well-publicized way to get them for no more than a reasonable reproduction cost. Files shared at the lab's discretion do not meet that. | "Open source software means the device is open." |
 | 3. Design files, no commercial use | No. | The license must allow people to make, sell, and distribute the design and its derivatives. A non-commercial clause breaks that (see Lesson 3). | "Public files mean open." |
 | 4. RISC-V | The specification is open. A particular chip is open hardware only if its own design files are released under an open license. | The difference between a specification and a product built from it. Ask what design information someone would still need to build a working chip. | "An open standard makes every product built on it open." |
+| 5. Water sampler | Open hardware. | Everything someone needs is public: editable design files, build documentation, firmware, and a license that lets them make, modify, share, and sell it. As with any project, confirm by reading the license text and opening the files. | Nothing. It is the model that the other cases are measured against. |
 
-Cases 2 and 3 have clear answers under the OSHWA definition. Cases 1 and 4 turn on one fact you can look up: the license on the scans, and whether the chip design itself is released.
+Cases 2, 3, and 5 have clear answers under the OSHWA definition. Cases 1 and 4 turn on one fact you can look up: the license on the scans, and whether the chip design itself is released. Case 5 is a made-up example. Use it as the reference point when you judge a real project.
 
 :::::::::::::::::
 :::::::::::::::::
