@@ -229,29 +229,35 @@ Identify three ways in which open science hardware aligns with library values of
 
 ## Examples of OSH in academia and beyond
 
-## Neuroscience: [Open Ephys](https://open-ephys.org/)
+These three projects come from different fields. Use the tabs to read each one.
 
-Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort across the global neuroscience community.
+::: tab
+
+### Open Ephys (neuroscience)
+
+[Open Ephys](https://open-ephys.org/) is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort across the global neuroscience community.
 
 ![Open Ephys piece of equipment](fig/oe.jpg){alt='Open Ephys equipment laid out on a white background: a data acquisition board in a clear case with cables attached, several small circuit boards, a servo motor, two LEDs and a black 3D-printed part.'}
 
-## Conservation ecology: AudioMoth - [Open Acoustic Devices](https://www.openacousticdevices.info/)
+### AudioMoth (conservation ecology)
 
-AudioMoth is a low-cost, open-source audio recorder designed for environmental and biodiversity research, capable of capturing both audible and ultrasonic sounds. Originally funded by UK research councils, it has been widely used to monitor wildlife and detect illegal activities impacting ecosystems, such as tracking jaguar and puma populations. Its affordability and open design have led to broader applications, including studies on human health and noise pollution. Now developed and distributed by Open Acoustic Devices, AudioMoth can be bought pre-assembled or built using freely available design files.
+AudioMoth, from [Open Acoustic Devices](https://www.openacousticdevices.info/), is a low-cost, open-source audio recorder designed for environmental and biodiversity research, capable of capturing both audible and ultrasonic sounds. Originally funded by UK research councils, it has been widely used to monitor wildlife and detect illegal activities impacting ecosystems, such as tracking jaguar and puma populations. Its affordability and open design have led to broader applications, including studies on human health and noise pollution. Now developed and distributed by Open Acoustic Devices, AudioMoth can be bought pre-assembled or built using freely available design files.
 
 ![An AudioMoth in the wild](fig/audiomoth.png){alt='A green AudioMoth circuit board sealed in a clear plastic bag and fastened to a tree branch, with leaves in the background.'}
 
-## Microscopy: [OpenFlexure](https://openflexure.org)
+### OpenFlexure (microscopy)
 
-OpenFlexure is a high-precision, 3D-printed microscope designed to be affordable, customizable, and easy to maintain, making it ideal for education, research, and even healthcare applications. Originally developed at the University of Bath and now co-developed with STICLab in Tanzania, it combines traditional microscope objectives or a Raspberry Pi camera with submicron stage precision. Its open, modular design allows users around the world to adapt the tool for needs like water quality testing or malaria diagnosis. By relying on locally printable parts, OpenFlexure enables communities to build and repair their own scientific equipment without costly servicing.
+[OpenFlexure](https://openflexure.org) is a high-precision, 3D-printed microscope designed to be affordable, customizable, and easy to maintain, making it ideal for education, research, and even healthcare applications. Originally developed at the University of Bath and now co-developed with STICLab in Tanzania, it combines traditional microscope objectives or a Raspberry Pi camera with submicron stage precision. Its open, modular design allows users around the world to adapt the tool for needs like water quality testing or malaria diagnosis. By relying on locally printable parts, OpenFlexure enables communities to build and repair their own scientific equipment without costly servicing.
 
 ![Latest version of the OpenFlexure microscope](fig/openflexure.jpg){alt='Latest version of the OpenFlexure microscope'}
+
+:::
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
 ## Challenge 2: Read a project's front door
 
-Open the Scientific Instruments section of the community-maintained [Awesome Open Hardware list](https://github.com/delftopenhardware/awesome-open-hardware) and choose one project that is not an example above (not Open Ephys, AudioMoth, or OpenFlexure). Spend about 10 minutes on its website or repository. Find out:
+Open the Scientific Instruments section of the community-maintained [Awesome Open Hardware list](https://github.com/delftopenhardware/awesome-open-hardware) and choose one project that is not one of the three in the tabs above (not Open Ephys, AudioMoth, or OpenFlexure). Spend about 10 minutes on its website or repository. Find out:
 
 1. Where are the design files, or what does the site say about them?
 2. Which license does the site name, if any?
