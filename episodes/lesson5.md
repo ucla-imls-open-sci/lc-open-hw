@@ -83,7 +83,7 @@ Below is a short guide to some key OSH communities and platforms:
 You don’t need to be an expert in every platform to help—just knowing what exists and how to help someone navigate it is a powerful way to connect researchers to support, feedback, and collaborators.
 
 
-::: challenge 
+:::: challenge 
 
 ## Challenge 1: Mapping communities
 
@@ -148,7 +148,7 @@ Participants in the first in-person run of this course named two areas where lib
 
 A practical first step is to build a short list of the offices on your campus that touch OSH, with a named contact for each, so you know where to send a researcher.
 
-::: challenge 
+:::: challenge 
 
 ## Challenge 2: Libraries as hubs for open science hardware
 
