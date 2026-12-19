@@ -251,7 +251,7 @@ OpenFlexure is a high-precision, 3D-printed microscope designed to be affordable
 
 ## Challenge 2: Read a project's front door
 
-Choose one of the three projects above (Open Ephys, AudioMoth, or OpenFlexure) and spend about 10 minutes on its website. Find out:
+Open the Scientific Instruments section of the community-maintained [Awesome Open Hardware list](https://github.com/delftopenhardware/awesome-open-hardware) and choose one project that is not an example above (not Open Ephys, AudioMoth, or OpenFlexure). Spend about 10 minutes on its website or repository. Find out:
 
 1. Where are the design files, or what does the site say about them?
 2. Which license does the site name, if any?
@@ -265,7 +265,7 @@ Then answer: could a researcher in a lab with no engineer use this project? What
 
 ## Sample findings
 
-Answers differ by project, and the websites change. This is what the home pages showed when we checked in December 2026:
+Answers differ by project, and the websites change. To show the level of detail to aim for, this is what the home pages of the three example projects showed when we checked in December 2026:
 
 - **OpenFlexure** has step-by-step build instructions, a page of vendors and parts suppliers, and a community forum. The site describes a commercial-friendly open-source license. The license text itself belongs with the design files, so a careful reader goes there to confirm it.
 - **Open Ephys** has a store of ready-made tools, documentation, a mailing list, and a link to its GitHub projects. It also has a License page and a repair policy.
@@ -276,6 +276,7 @@ Points to draw out:
 - A project can sell finished units and still be open. Selling hardware does not make a design closed.
 - The license is often the hardest item to find. If you cannot find it in two clicks, that is a finding to report, not a failure of your search.
 - A good answer names the question that was hardest and says where the learner looked.
+- The list is a set of leads. It does not say which projects are well documented or openly licensed, which is why you check each one.
 
 :::::::::::::::::::::::::::
 ::::::::::::::::::::::::::
