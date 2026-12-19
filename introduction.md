@@ -22,7 +22,7 @@ exercises: 10
 
 ## Why a course for librarians?
 
-Librarians already work with much of what makes open science hardware (OSH) useful: open data and open software, git forges and repositories, licensing, citation, and the local research community. Three things make librarians well placed to support OSH:
+Many librarians already work with much of what makes open science hardware (OSH) useful: open data and open software, git forges (websites such as GitHub or GitLab that host shared code and design files) and repositories, licensing, citation, and the local research community. Three things make librarians well placed to support OSH:
 
 -   **Reach.** Each librarian supports many researchers, so one librarian who knows where to look and what to ask can help many projects.
 -   **Findability.** Librarians know metadata, discovery and how to evaluate sources, and hardware designs are hard to find.
@@ -181,7 +181,7 @@ How does OSH align with FAIR principles?
 People in the community are working towards alignment with FAIR, to make OSH:
 - Findable: Projects are shared with searchable metadata on open platforms.
 - Accessible: Designs are available online under open licenses—no paywalls or restrictions.
-- Interoperable: Uses standard, widely accepted formats like STL or CSV, and modular designs that work well with other systems.
+- Interoperable: Uses standard, widely accepted formats like STL (a common file format for 3D printing) or CSV (a plain-text table), and modular designs that work well with other systems.
 - Reusable: Complete documentation and clear licensing make it easy for others to build, adapt, and improve on the work.
 
 ::::::::
@@ -221,17 +221,17 @@ Identify three ways in which open science hardware aligns with library values of
 
 ## Examples of OSH in academia and beyond
 
-### Neuroscience: [Open Ephys](https://open-ephys.org/)
+## Neuroscience: [Open Ephys](https://open-ephys.org/)
 
 Open Ephys is an open-source, employee-owned cooperative that aims to make neuroscience research more accessible by providing high-quality, affordable tools for electrophysiology. Founded in 2014, it supports researchers in building their own open-source rigs and promotes community ownership of scientific tools. By focusing on collaboration, open standards, and alternatives to commercial systems, Open Ephys helps reduce duplication of effort and fosters innovation across the global neuroscience community.
 
 ![Open Ephys piece of equipment](fig/oe.jpg)
 
-## Conservation ecology: Audiomoth - [Open Acoustic Devices](https://www.openacousticdevices.info/)
+## Conservation ecology: AudioMoth - [Open Acoustic Devices](https://www.openacousticdevices.info/)
 
 AudioMoth is a low-cost, open-source audio recorder designed for environmental and biodiversity research, capable of capturing both audible and ultrasonic sounds. Originally funded by UK research councils, it has been widely used to monitor wildlife and detect illegal activities impacting ecosystems, such as tracking jaguar and puma populations. Its affordability and open design have led to broader applications, including studies on human health and noise pollution. Now developed and distributed by Open Acoustic Devices, AudioMoth can be bought pre-assembled or built using freely available design files.
 
-![An Audiomoth in the wild](fig/audiomoth.png)
+![An AudioMoth in the wild](fig/audiomoth.png)
 
 ## Microscopy: [OpenFlexure](https://openflexure.org)
 
@@ -259,5 +259,6 @@ Many possible answers!
 - OSH addresses the limitations of proprietary “black box” tools by promoting reproducibility, accessibility, and customization.
 - It empowers researchers worldwide, especially those with limited resources, to participate in and contribute to science.
 - Examples of open science hardware can be found in most academic fields, with salient examples in neuroscience, environmental monitoring and microscopy 
+- Recognizing an example is only the first step. The next lesson looks at what a project has to share before another person can reuse it.
 
 ::::::::::::::::::::::::

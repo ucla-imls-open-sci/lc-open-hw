@@ -42,7 +42,9 @@ Licenses for OSH fall into two broad categories:
 
 The CERN Open Hardware Licence (OHL) is currently one of the most widely recommended licenses in OSH. Its three variants—strongly reciprocal (CERN-OHL-S), weakly reciprocal (CERN-OHL-W), and permissive (CERN-OHL-P)—allow researchers to choose the level of openness and control they’re comfortable with.
 
-![Permission overview for software licences, from The Turing Way](fig/lic.png)
+![A table from The Turing Way comparing what four kinds of software license allow: strong copyleft, weak copyleft, permissive and proprietary. Use for anything and private changes are allowed under all the open types. Distributing the original, a modified version or a combined work requires the same license with source under strong copyleft, the same license with source (for combined works, any license with binary additions) under weak copyleft, and may be done under any license and binary-only under a permissive license. Proprietary licenses rarely allow any of these.](fig/lic.png)
+
+The table describes software licenses. Use it as an analogy for hardware licenses, not as a statement of what a hardware license allows.
 
 When helping a researcher choose a license or evaluate an existing one, consider the following questions:
 
@@ -140,4 +142,5 @@ Find an example of a project using CERN-OHL and summarize why this license fits 
 -   Two main types of open licenses: Copyleft (e.g. CERN-OHL-S, TAPR OHL), requiring that any derivatives are shared under the same license; Permissive (e.g. Solderpad, CERN-OHL-P), allowing broad reuse with minimal restrictions, including in proprietary contexts.
 -   The CERN Open Hardware Licence v2 is the most used one, and offers three variants (Strong, Weak, Permissive) to suit different openness levels.
 -   Not all Creative Commons licenses are truly open source—those with NC (Non-Commercial) or ND (No Derivatives) clauses restrict reuse and are not suitable for OSH.
+-   Knowing what a license permits is one check on a design. The next lesson shows how to find candidate designs and check them for documentation and licensing together.
 :::
