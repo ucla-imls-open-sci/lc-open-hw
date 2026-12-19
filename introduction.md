@@ -115,23 +115,29 @@ What they share is the idea that other people should be able to study, modify, m
 
 ## Grey areas: does it count as open hardware?
 
-Discuss each case with a neighbour. Is it open hardware? What would you need to know to decide?
+Discuss each case with a neighbour. For each one, give a verdict (open hardware, not open hardware, or it depends) and name the one fact that would change your verdict.
 
 1.  A natural history museum shares high-resolution 3D scans of shells so that researchers can print copies.
 2.  A lab publishes the code for a sensor, but the circuit design files are only available "on request".
 3.  A project shares its design files, but under a license that forbids commercial use.
 4.  RISC-V is an open specification for computer chips, developed at UC Berkeley. Anyone can build chips from it.
+5.  A university lab publishes a low-cost water sampler on a public repository. The post includes the editable CAD files and print-ready STL files, a bill of materials, assembly instructions, and the firmware, all under the CERN-OHL-P license.
 
 ::::::::::::::::: solution
 
-## Some things to consider
+## Verdicts and what decides them
 
-1.  The scans are a digital file, and the printed shells are copies of a natural object, not a designed device. Whether it is "hardware" depends on what you mean by the word, and the licence on the scans matters. It is a good example of the edge of the definition.
-2.  Open software on closed hardware is not open hardware. Files available only on request are a barrier to the freedom to study, modify, make and share.
-3.  Licenses with non-commercial clauses are not considered open source (see Lesson 3), so this project would not meet the OSHWA definition.
-4.  RISC-V is a specification for how a chip's processor works, not a finished chip. Ask what the specification makes open, and what design information someone would still need to build a working chip from it. Whether it counts as open hardware depends on how you read definitions that speak of the design specifications of a physical object, and this is a case where an expert may decide. It shows how much the word covers.
+The verdicts below follow the [OSHWA Open Source Hardware Definition](https://www.oshwa.org/definition/), which covers tangible artifacts whose design has been released so that anyone can make, modify, distribute, use, and sell them.
 
-There is not always one right answer. The point is to see which questions to ask.
+| Case | Verdict | What decides it | A common mistake it shows |
+|:--|:--|:--|:--|
+| 1. Shell scans | Open data or open 3D content, not a designed device. It counts as open hardware only if you stretch "design" to cover a scan. | A shell is a natural object, and a scan is not documentation of a designed thing. The license on the scans still matters. | "If I can print it, it is hardware." |
+| 2. Code public, circuit files "on request" | Not open hardware as described. | The definition asks for design files plus a well-publicized way to get them for no more than a reasonable reproduction cost. Files shared at the lab's discretion do not meet that. | "Open source software means the device is open." |
+| 3. Design files, no commercial use | No. | The license must allow people to make, sell, and distribute the design and its derivatives. A non-commercial clause breaks that (see Lesson 3). | "Public files mean open." |
+| 4. RISC-V | The specification is open. A particular chip is open hardware only if its own design files are released under an open license. | The difference between a specification and a product built from it. Ask what design information someone would still need to build a working chip. | "An open standard makes every product built on it open." |
+| 5. Water sampler | Open hardware. | Everything someone needs is public: editable design files, build documentation, firmware, and a license that lets them make, modify, share, and sell it. As with any project, confirm by reading the license text and opening the files. | Nothing. It is the model that the other cases are measured against. |
+
+Cases 2, 3, and 5 have clear answers under the OSHWA definition. Cases 1 and 4 turn on one fact you can look up: the license on the scans, and whether the chip design itself is released. Case 5 is a made-up example. Use it as the reference point when you judge a real project.
 
 :::::::::::::::::
 :::::::::::::::::
@@ -243,13 +249,34 @@ OpenFlexure is a high-precision, 3D-printed microscope designed to be affordable
 
 ::::::::::::::::::::::::::::::::::::: challenge 
 
-## Challenge 2: Find open science hardware projects
+## Challenge 2: Read a project's front door
 
-Use a simple browser search and list the three most interesting open science hardware projects you can find online.
+Open the Scientific Instruments section of the community-maintained [Awesome Open Hardware list](https://github.com/delftopenhardware/awesome-open-hardware) and choose one project that is not an example above (not Open Ephys, AudioMoth, or OpenFlexure). Spend about 10 minutes on its website or repository. Find out:
+
+1. Where are the design files, or what does the site say about them?
+2. Which license does the site name, if any?
+3. Is there a build or assembly guide?
+4. Where could a researcher ask for help?
+5. Can someone buy it ready made, or only build it?
+
+Then answer: could a researcher in a lab with no engineer use this project? What was the hardest question to answer, and where did you look?
 
 ::::::::::::::::::::::::::::::: solution 
 
-Many possible answers!
+## Sample findings
+
+Answers differ by project, and the websites change. To show the level of detail to aim for, this is what the home pages of the three example projects showed when we checked in December 2026:
+
+- **OpenFlexure** has step-by-step build instructions, a page of vendors and parts suppliers, and a community forum. The site describes a commercial-friendly open-source license. The license text itself belongs with the design files, so a careful reader goes there to confirm it.
+- **Open Ephys** has a store of ready-made tools, documentation, a mailing list, and a link to its GitHub projects. It also has a License page and a repair policy.
+- **AudioMoth** sells through official distributors and an online shop, and offers software, alternative firmware, datasheets, and a support forum. We did not find the hardware license on the home page, so a librarian would need to look further.
+
+Points to draw out:
+
+- A project can sell finished units and still be open. Selling hardware does not make a design closed.
+- The license is often the hardest item to find. If you cannot find it in two clicks, that is a finding to report, not a failure of your search.
+- A good answer names the question that was hardest and says where the learner looked.
+- The list is a set of leads. It does not say which projects are well documented or openly licensed, which is why you check each one.
 
 :::::::::::::::::::::::::::
 ::::::::::::::::::::::::::

@@ -34,6 +34,7 @@ Links mentioned in the lesson and during workshops, grouped by episode.
 
 ### Lesson 4: Open science hardware best practices
 
+- [Awesome Open Hardware](https://github.com/delftopenhardware/awesome-open-hardware) (community-maintained list; see its Scientific Instruments section)
 - [The Turing Way: Open Source Hardware](https://book.the-turing-way.org/reproducible-research/open/open-hardware)
 - [DataCite metadata schema: resourceTypeGeneral values](https://datacite-metadata-schema.readthedocs.io/en/4.6/appendices/appendix-1/resourceTypeGeneral/)
 - [RDA FAIR Principles for Research Hardware group](https://www.rd-alliance.org/groups/fair-principles-research-hardware/)

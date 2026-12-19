@@ -91,7 +91,21 @@ Create a short referral guide or table listing 3–5 OSH communities or platform
 
 ::: solution 
 
-Any of the communities listed above, or any new ones brought by learners.
+## A model entry
+
+Two entries drawn from the table above show the level of detail to aim for:
+
+- **GOSH (Gathering for Open Science Hardware).** For developers, researchers, and educators who want a global community that connects open hardware to science and social justice. Offers a forum, a mailing list, and community calls. Connect through the forum.
+- **OSHWA (Open Source Hardware Association).** For designers, educators, and researchers who want advocacy, policy information, or certification. The certification directory also helps people find documented designs. Connect through the website or newsletter.
+
+A good referral entry:
+
+- says who the community is for, in plain words
+- names the kind of help it gives (answers to questions, policy, certification, finding designs)
+- gives one concrete way to connect
+- notes how you checked it, for example that the forum had recent posts
+
+If a learner chooses a community that is not in the table, check that it has recent activity and a way to contact people before listing it.
 
 :::
 
@@ -154,9 +168,27 @@ A practical first step is to build a short list of the offices on your campus th
 
 What role does your library already play in supporting open communities? Consider your spaces, programs, and partnerships. Which of the offices described above (makerspace, OSPO, tech transfer, research office) exist at your institution, and who is the contact in each? Where might OSH fit in or expand your existing work?
 
+Fill in a table with one row for each office you find: the office, a contact (a job title is enough if you do not know the person), and what they could do for a researcher with an OSH project. Mark any row where you are not sure the office exists.
+
 ::: solution 
 
-Free answers
+## A sample table
+
+Your answers will name different offices. A completed table might look like this:
+
+| Office | Contact | What they could do for an OSH project |
+|:--|:--|:--|
+| Makerspace | Space manager | Prototyping tools and training, and staff who can help document a build |
+| Open source program office | Program coordinator | Advice on licensing and sharing, and whether hardware is in scope |
+| Technology transfer | Licensing associate | Questions about who owns a design and whether it can be openly licensed |
+| Research office or research computing | Research development staff | Funder requirements for sharing, and a place to host files |
+
+Points to draw out:
+
+- It is fine to write "unknown" for a contact. Finding out who it is can be your first action.
+- Many campuses have no OSPO. If yours does not, a network such as the UC OSPO Network may help.
+- A researcher asking about an open license may need both the OSPO and tech transfer, so note which offices already work together.
+- Pick one row and decide on a next step: who you will email, and what you will ask.
 
 :::
 
