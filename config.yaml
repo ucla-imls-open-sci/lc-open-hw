@@ -60,10 +60,10 @@ contact: 'julieta@opensciencehardware.org'
 # Order of episodes in your lesson
 episodes:
 - introduction.md
-- lesson2.md
-- lesson3.md
-- lesson4.md
-- lesson5.md
+- how-osh-works.md
+- licenses.md
+- best-practices.md
+- communities.md
 
 # Information for Learners
 learners:
