@@ -110,7 +110,7 @@ Many communities are beginner-friendly and value a wide range of contributions, 
 
 These contributions help others and are often welcomed, even if they don’t involve new inventions. You can also encourage researchers to attend virtual gatherings or community calls, where they can meet others working on similar challenges and learn how knowledge and tools circulate outside traditional publication venues.
 
-Reminding researchers that OSH communities are collaborative—not competitive—spaces can reduce hesitation and help build confidence. You might suggest starting with a “lurking” phase (reading discussions, reviewing existing posts), followed by small contributions, and eventually deeper participation if they feel comfortable.
+Reminding researchers that many OSH communities are collaborative spaces, and that experiences differ between communities, can reduce hesitation and help build confidence. You might suggest starting with a “lurking” phase (reading discussions, reviewing existing posts), followed by small contributions, and eventually deeper participation if they feel comfortable.
 
 ## Where libraries and universities already support OSH
 
@@ -167,7 +167,7 @@ Free answers
 - Researchers engage with OSH as both developers (creating and sharing new tools) and users (replicating or adapting existing tools); recognizing this distinction helps you offer the right support.
 - Support can include recommending forums, guiding participation, and lowering entry barriers
 - OSH communities value all types of contributions, from bug fixes and documentation improvements to new use cases and adaptations.
-- Many researchers hesitate to engage; librarians can help normalize participation and foster confidence by highlighting that OSH is collaborative, not competitive.
+- Many researchers hesitate to engage; librarians can help normalize participation and build confidence by highlighting that many OSH communities are collaborative and welcome small contributions.
 - Your library can support open communities through referrals, programming, infrastructure, or peer learning.
 
 :::
