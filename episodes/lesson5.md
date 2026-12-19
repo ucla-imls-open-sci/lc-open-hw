@@ -72,30 +72,30 @@ Below is a short guide to some key OSH communities and platforms:
 
 |            Community / Platform            	|                               Focus                              	|                    Who It’s For                   	|                 How to Connect                 	|
 |:------------------------------------------:	|:----------------------------------------------------------------:	|:-------------------------------------------------:	|:----------------------------------------------:	|
-| Gathering for Open Science Hardware (GOSH) 	| Global community promoting OSH for science and social justice    	| Developers, researchers, educators                	| Forum, mailing list, community calls           	|
-| Open Science Hardware Foundation (OSHF)    	| Stewardship of the GOSH movement, fiscal sponsorship, governance 	| Institutions, funders, community builders         	| Website, contact form, governance updates      	|
-| OSHWA (Open Source Hardware Association)   	| Advocacy, policy, and certification                              	| Designers, educators, researchers                 	| Website, newsletter, certification directory   	|
-| Public Lab                                 	| Community science & environmental monitoring                     	| Activist researchers, educators, community groups 	| PublicLab.org, Q&A forum, open calls           	|
-| Wikifactory                                	| Collaborative platform for hardware design                       	| Makers, product developers                        	| Platform, project hosting, discussions         	|
-| CERN Open Hardware Repository (OHR)        	| Scientific hardware sharing and collaboration                    	| Scientists, engineers                             	| OHR, Git-based repositories                    	|
+| [Gathering for Open Science Hardware (GOSH)](https://forum.openhardware.science) 	| Global community promoting OSH for science and social justice    	| Developers, researchers, educators                	| Forum, mailing list, community calls           	|
+| [Open Science Hardware Foundation (OSHF)](https://opensciencehardware.org)    	| Stewardship of the GOSH movement, fiscal sponsorship, governance 	| Institutions, funders, community builders         	| Website, contact form, governance updates      	|
+| [OSHWA (Open Source Hardware Association)](https://www.oshwa.org)   	| Advocacy, policy, and certification                              	| Designers, educators, researchers                 	| Website, newsletter, certification directory   	|
+| [Public Lab](https://publiclab.org)                                 	| Community science & environmental monitoring                     	| Activist researchers, educators, community groups 	| PublicLab.org, Q&A forum, open calls           	|
+| [Wikifactory](https://wikifactory.com)                                	| Collaborative platform for hardware design                       	| Makers, product developers                        	| Platform, project hosting, discussions         	|
+| [CERN Open Hardware Repository (OHR)](https://ohwr.org)        	| Scientific hardware sharing and collaboration                    	| Scientists, engineers                             	| OHR, Git-based repositories                    	|
 | Local makerspaces / fab labs               	| Prototyping tools and peer exchange                              	| Beginners to advanced users                       	| Local directories, Meetup, university networks 	|
 
 You don’t need to be an expert in every platform to help—just knowing what exists and how to help someone navigate it is a powerful way to connect researchers to support, feedback, and collaborators.
 
 
-::: challenge 
+:::: challenge 
 
 ## Challenge 1: Mapping communities
 
-Create a short referral guide or table listing 3–5 OSH communities or platforms you would feel confident pointing researchers toward. For each, describe in 1–2 sentences who it’s for, what type of support it offers, and how to connect. If you’re unsure about one, explore its website or forum and note what kind of questions are typically asked.
-
-:::
+Create a short referral guide or table listing 3–5 OSH communities or platforms you would feel confident pointing researchers toward. For each, describe in 1–2 sentences who it’s for, what type of support it offers, and how to connect. Use the links in the table above or the [Reference page](../learners/reference.md) to open each entry, and check at least one of them yourself before you list it. If you’re unsure about one, explore its website or forum and note what kind of questions are typically asked.
 
 ::: solution 
 
 Any of the communities listed above, or any new ones brought by learners.
 
 :::
+
+::::
 
 ## Supporting researchers to participate in OSH Communities
 
@@ -148,19 +148,19 @@ Participants in the first in-person run of this course named two areas where lib
 
 A practical first step is to build a short list of the offices on your campus that touch OSH, with a named contact for each, so you know where to send a researcher.
 
-::: challenge 
+:::: challenge 
 
 ## Challenge 2: Libraries as hubs for open science hardware
 
 What role does your library already play in supporting open communities? Consider your spaces, programs, and partnerships. Which of the offices described above (makerspace, OSPO, tech transfer, research office) exist at your institution, and who is the contact in each? Where might OSH fit in or expand your existing work?
-
-:::
 
 ::: solution 
 
 Free answers
 
 :::
+
+::::
 
 ::: keypoints 
 
